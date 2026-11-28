@@ -16,7 +16,7 @@ This repository contains no source code. It is the public home of TMI: documenta
 **You may not**
 
 - Reuse, redistribute or modify the artwork, character art, stickers, logo or branding for any other purpose.
-- Redistribute the TMI application outside the official channels ([the website](https://www.tokenforest.com.au/tmi/en/) and [the releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases)).
+- Redistribute the TMI application outside the official channels ([the website](https://www.tokenforest.com.au/tmi/en/) and [the releases page](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases)).
 - Present TMI materials as your own, or use them in other software, games or asset packs.
 
 No open-source license is granted by this repository.
@@ -39,7 +39,7 @@ For permissions beyond the above (press, partnerships and so on), contact [conta
 **你不可以**
 
 - 把美术、角色立绘、表情包、标志或品牌素材挪作他用、再分发或修改。
-- 在官方渠道（[官网](https://www.tokenforest.com.au/tmi/zh/)和 [Releases 页面](https://github.com/Ericcccccc777/Poietic-TokenForest/releases)）以外再分发 TMI 应用。
+- 在官方渠道（[官网](https://www.tokenforest.com.au/tmi/zh/)和 [Releases 页面](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases)）以外再分发 TMI 应用。
 - 把 TMI 的素材说成是你自己的，或者用在别的软件、游戏、素材包里。
 
 这个仓库不授予任何开源许可。
@@ -62,7 +62,7 @@ For permissions beyond the above (press, partnerships and so on), contact [conta
 **할 수 없는 것**
 
 - 아트, 캐릭터 일러스트, 스티커, 로고, 브랜드 자산을 다른 목적으로 재사용, 재배포, 수정하기.
-- 공식 경로([웹사이트](https://www.tokenforest.com.au/tmi/en/)와 [릴리스 페이지](https://github.com/Ericcccccc777/Poietic-TokenForest/releases)) 밖에서 TMI 앱을 재배포하기.
+- 공식 경로([웹사이트](https://www.tokenforest.com.au/tmi/en/)와 [릴리스 페이지](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases)) 밖에서 TMI 앱을 재배포하기.
 - TMI의 자료를 자기 것으로 내세우거나 다른 소프트웨어, 게임, 에셋 팩에 쓰기.
 
 이 저장소는 어떤 오픈 소스 라이선스도 부여하지 않습니다.

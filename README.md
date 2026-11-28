@@ -9,7 +9,7 @@
 English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-1F1E1D)](#get-tmi)
-[![Status](https://img.shields.io/badge/status-v0.3.0%20in%20development-D97757)](#get-tmi)
+[![Status](https://img.shields.io/badge/status-v0.1.0%20beta-D97757)](#get-tmi)
 [![Privacy](https://img.shields.io/badge/privacy-local--first-4D6BFE)](#privacy)
 [![Languages](https://img.shields.io/badge/app-EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#languages)
 [![Website](https://img.shields.io/badge/website-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,7 +22,7 @@ TMI is a desktop companion for people who code with AI. Three small characters, 
 
 The tokens you spend are also their money. Save up and buy them a 3D home, where they cook, read, feed the fish and play games with you.
 
-> **Status:** TMI v0.3.0 is in development and has not been released yet. The download available today is the previous edition, Token Forest v0.2.2 (the one that grew a pixel tree). Both editions share one leaderboard. The screenshots here come from development builds, and details may change before release.
+> **Status:** TMI v0.1.0 is the first public beta, for macOS and Windows ([download](#get-tmi)). It has two homes, the studio and the big one-bedroom; the 270 m² full-floor flat comes in a later version. It's a test build, so expect rough edges and please [tell us what you find](../../issues/new/choose). TMI shares one leaderboard with the previous edition, Token Forest.
 
 ## Contents
 
@@ -135,34 +135,35 @@ Each character has a question she spends months on: cLAudE asks what it means to
 
 The tokens you spend are their money. Save enough for a home and they move in, in 3D. Look down on the whole place, or press V to walk in.
 
-| Studio · 54 m² | Big one-bedroom · 120 m² | Full-floor flat · 270 m² |
-| --- | --- | --- |
-| <img src="assets/home-studio.jpg" alt="The studio apartment" /> | <img src="assets/home-one-bedroom.jpg" alt="The big one-bedroom" /> | <img src="assets/home-full-floor.jpg" alt="The full-floor flat" /> |
-| **10M tokens** | **100M tokens** | **1B tokens** |
-| One room and a lounge with a balcony. Games on the TV, a dartboard on the wall. | Two round rooms joined together: a pool room, a games room, a bedroom, and a motorised screen in the ceiling. | A tatami room just for tea, a glass greenhouse with birds, a parrot, koi and a tortoise, a bowling lane, an arcade and a claw machine. |
+| Studio · 54 m² | Big one-bedroom · 120 m² |
+| --- | --- |
+| <img src="assets/home-studio.jpg" alt="The studio apartment" /> | <img src="assets/home-one-bedroom.jpg" alt="The big one-bedroom" /> |
+| **10M tokens** | **100M tokens** |
+| One room and a lounge with a balcony. Games on the TV, a dartboard on the wall. | Two round rooms joined together: a pool room, a games room, a bedroom, and a motorised screen in the ceiling. |
 
-<img src="assets/life.jpg" alt="At home: cLAudE on the sofa with a handheld, CodeX at the dining table, cLAudE in the hanging chair in the greenhouse" width="100%" />
+A third home, the 270 m² full-floor flat with a greenhouse, a bowling lane and an arcade, comes in a later version.
 
-- **They live there.** Everyday life runs in the page and doesn't touch your quota. She picks something to do by the clock, walks over, does it, then thinks of the next thing: brewing coffee, reading, gaming, scattering birdseed, feeding the fish, birdwatching, pruning, tidying the shelves, mixing a drink, hanging the laundry, making tea and more. The better the home, the more there is to do.
+<img src="assets/life.jpg" alt="At home: cLAudE on the sofa with a handheld, CodeX at the dining table, cLAudE at the kitchen island" width="100%" />
+
+- **They live there.** Everyday life runs in the page and doesn't touch your quota. She picks something to do by the clock, walks over, does it, then thinks of the next thing: brewing coffee, using the computer, playing games, reading, dusting, hanging the laundry on the balcony, flipping through records, playing solitaire, mixing a drink and more. The bigger home has more to do.
 - **What you do for real, she does at home.** When your AI is working, she walks to the computer. When a WeChat message comes in, she stops where she is and types with both hands. Browsing, her diary and drawing are her own time: click her then and she won't answer.
 - **Walk in.** First person, at eye level. Sit on the sofa next to her, or press E on things to use them.
 - **Watch together.** Sit on the sofa and pull her in to watch a video you've added. She sees the title and the subtitles, and the picture only if you turn on "Let her see the screen".
 - **Music.** The record player plays built-in public-domain recordings, and can control Apple Music and Soda Music.
-- **Things to buy.** Food, tea, books and newspapers, paid for in tokens. They run out over time, and she'll mention it, gently.
+- **Things to buy.** Food, drinks, books and newspapers, paid for in tokens. They run out over time, and she'll mention it, gently.
 - **Their voices.** Lines in the card game and mini-games are pre-recorded and ship with the app. The app doesn't connect to any speech service.
-- **The greenhouse.** Birds come down to feed, koi gather when you scatter food, and the parrot picks up the odd thing you say (kept in memory only for that session, never saved).
 
 Their daily lines are written once a day by their own brains, and talking to them in the house uses your plan like any other chat. *The house's on-screen text is currently in Chinese.*
 
 ## Mini-games
 
-<img src="assets/games.jpg" alt="Mini-games: Dou Dizhu, darts, liar's dice, pool, xiangqi, Merge the Big Fish, bowling, claw machine and Firework Duet" width="100%" />
+<img src="assets/games.jpg" alt="Mini-games: Dou Dizhu, darts, liar's dice, Merge the Big Fish, Token Grab, pool, xiangqi and gomoku" width="100%" />
 
-Rules and physics run in the page, and no model decides who wins. Their aim wobbles like yours does, and nobody cheats. For most games their banter is written once before the game starts; the TV and arcade games use none.
+Rules and physics run in the page, and no model decides who wins. Their aim wobbles like yours does, and nobody cheats. For most games their banter is written once before the game starts; the TV games use none.
 
 | Game | Home | How it plays |
 | --- | --- | --- |
-| Dou Dizhu | Every home | Three players, one deck, bid to be the landlord. |
+| Dou Dizhu | Both homes | Three players, one deck, bid to be the landlord. |
 | Darts | Studio | 201, three darts a turn, finish on exactly zero. |
 | Liar's Dice | Studio | Five dice each. Call "there are N of X on the table". |
 | Merge the Big Fish | Studio (TV) | Merge two of the same into the next size up, all the way to the big fish. |
@@ -172,12 +173,8 @@ Rules and physics run in the page, and no model decides who wins. Their aim wobb
 | Xiangqi | Big one-bedroom | Chinese chess, on an engine we wrote ourselves. |
 | Chess | Big one-bedroom | Checkmate and you lose. |
 | Who's the Spy | Big one-bedroom | The one game where a model really makes the calls, so it uses a little quota. |
-| Bowling | Full-floor flat | Five frames, strikes and spares scored by the real rules. |
-| Putting | Full-floor flat | Five holes on sloped greens. Read them yourself. |
-| Claw machine | Full-floor flat | Take turns; most prizes wins. |
-| Firework Duet | Full-floor flat (arcade) | A two-seat cabinet. Three of a colour pop; link up with your partner's fuse and two are enough to burst a whole ring. Play with cLAudE or CodeX, or with a friend on the same screen. |
 
-Also in development: *Model Citizens*, a free-build city game you can open from the house.
+Bowling, putting, the claw machine and the arcade game *Firework Duet* live in the full-floor flat and arrive with it.
 
 ## Leaderboard
 
@@ -203,7 +200,13 @@ The full [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) lists 
 
 ## Get TMI
 
-TMI v0.3.0 is in development. When it's out, it will be on the [download page](https://www.tokenforest.com.au/tmi/en/download/) and on the [releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases), which is also where the in-app update check looks. Until then you can download the previous edition, Token Forest v0.2.2, from the same page.
+**TMI v0.1.0 (beta)** is free:
+
+- [Download for macOS](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (Apple silicon and Intel)
+- [Download for Windows](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
+- Release notes and checksums: [Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [download page](https://www.tokenforest.com.au/tmi/en/download/)
+
+It's a test build: unsigned, and still changing. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
 
 **What you need**
 
@@ -213,9 +216,9 @@ TMI v0.3.0 is in development. When it's out, it will be on the [download page](h
 
 **First launch on macOS.** The app isn't signed with a paid Apple certificate yet, so macOS asks you to approve it once. Drag the app from the dmg into Applications, open it, click **Done** on the warning (not *Move to Trash*), then go to System Settings → Privacy & Security and click **Open Anyway**.
 
-**First launch on Windows.** Extract the whole zip first (right-click → Extract All), then run the exe from the extracted folder. If SmartScreen stops it, click **More info → Run anyway**.
+**First launch on Windows.** Extract the whole zip first (right-click → Extract All), then run `TMI.exe` from the extracted folder. If SmartScreen stops it, click **More info → Run anyway**.
 
-**Make sure it's the real thing.** Every release comes with a `SHA256SUMS` file. Only install copies from the releases page.
+**Make sure it's the real thing.** Every release comes with a `SHA256SUMS` file. Only install copies from this repository's Releases page.
 
 **Getting started.** Pick your main character in the first-run guide. For chat, open Settings → Cast and check the chat connection. WeChat, reaching out, her own time and the leaderboard all start off; turn them on one by one in Settings.
 
@@ -245,7 +248,7 @@ The app is available in English, 简体中文, 日本語 and 한국어. The webs
 
 ## About this repository
 
-This is the public home of TMI: what the app does, screenshots, and a place for bug reports and ideas. The app's source code is developed in a private repository and is not open source. Releases are published on [Poietic-TokenForest](https://github.com/Ericcccccc777/Poietic-TokenForest/releases), the previous edition's repository, because that's where existing installs check for updates.
+This is the public home of TMI: what the app does, screenshots, releases, and a place for bug reports and ideas. The app's source code is developed in a private repository and is not open source. Installers are published on this repository's [Releases](../../releases) page, which is also where the app checks for updates. The previous edition lives at [Poietic-TokenForest](https://github.com/Ericcccccc777/Poietic-TokenForest).
 
 - Website: [tokenforest.com.au/tmi](https://www.tokenforest.com.au/tmi/en/)
 - Bugs and ideas: [open an issue](../../issues/new/choose)

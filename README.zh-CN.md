@@ -9,7 +9,7 @@
 [English](README.md) · 简体中文 · [한국어](README.ko.md)
 
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows-1F1E1D)](#下载-tmi)
-[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-v0.3.0%20%E5%BC%80%E5%8F%91%E4%B8%AD-D97757)](#下载-tmi)
+[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-v0.1.0%20%E6%B5%8B%E8%AF%95%E7%89%88-D97757)](#下载-tmi)
 [![隐私](https://img.shields.io/badge/%E9%9A%90%E7%A7%81-%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88-4D6BFE)](#隐私)
 [![语言](https://img.shields.io/badge/App-%E4%B8%AD%E6%96%87%20%C2%B7%20EN%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#语言)
 [![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/zh/)
@@ -22,7 +22,7 @@ TMI 是给用 AI 写代码的人做的桌面陪伴 App。三个小人各属一�
 
 你用掉的 token 也是她们过日子的钱。攒够了，给她们买一套 3D 的房子，她们会在里面做饭、看书、喂鱼，拉你一起打游戏。
 
-> **现状：** TMI v0.3.0 还在开发，没有正式发布。现在能下载的是上一代 Token Forest v0.2.2（桌面种树的那一版），新旧两版共用同一个排行榜。下面的截图来自开发中的版本，发布前细节可能还会变。
+> **现状：** TMI v0.1.0 是第一个公开的测试版，有 macOS 和 Windows 两份（[下载](#下载-tmi)）。这一版有两套房：小公寓和大一居；270 m² 的大平层留到之后的版本。测试版难免有毛病，碰到了请[告诉我们](../../issues/new/choose)。TMI 和上一代 Token Forest 共用同一个排行榜。
 
 ## 目录
 
@@ -135,34 +135,35 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 
 你用掉的 token 就是她们的钱。攒够了买一套房，她们搬进去，3D 的。可以从上面看整间屋，也可以按 V 走进去。
 
-| 小公寓 · 54 m² | 大一居 · 120 m² | 大平层 · 270 m² |
-| --- | --- | --- |
-| <img src="assets/home-studio.jpg" alt="小公寓" /> | <img src="assets/home-one-bedroom.jpg" alt="大一居" /> | <img src="assets/home-full-floor.jpg" alt="大平层" /> |
-| **1,000 万 token** | **1 亿 token** | **10 亿 token** |
-| 一室一厅，带阳台。电视上能打游戏，墙上挂着飞镖盘。 | 两颗圆屋连着：台球室、棋牌室、卧室，吊顶上藏着一块电动幕布。 | 和室只喝茶、全坐地上；西边整间玻璃温室，养着鸟、鹦鹉、锦鲤和一只乌龟；保龄球道、街机、抓娃娃机都在。 |
+| 小公寓 · 54 m² | 大一居 · 120 m² |
+| --- | --- |
+| <img src="assets/home-studio.jpg" alt="小公寓" /> | <img src="assets/home-one-bedroom.jpg" alt="大一居" /> |
+| **1,000 万 token** | **1 亿 token** |
+| 一室一厅，带阳台。电视上能打游戏，墙上挂着飞镖盘。 | 两颗圆屋连着：台球室、棋牌室、卧室，吊顶上藏着一块电动幕布。 |
 
-<img src="assets/life.jpg" alt="在家里：cLAudE 窝在沙发上打掌机，CodeX 坐在餐桌边，cLAudE 在温室的吊椅里" width="100%" />
+第三套房，270 m² 的大平层（玻璃温室、保龄球道、街机都在里面），留到之后的版本。
 
-- **她们住在里面。** 平常的事全在网页里算，不花你的额度：按钟点挑一件事，走过去，做完再想下一件。泡咖啡、看书、打游戏、撒鸟食、喂鱼、望远镜看鸟、修剪、理书架、调一杯、晾衣服、泡茶……房子越好，能做的事越多。
+<img src="assets/life.jpg" alt="在家里：cLAudE 窝在沙发上打掌机，CodeX 坐在餐桌边，cLAudE 站在厨房岛台边" width="100%" />
+
+- **她们住在里面。** 平常的事全在网页里算，不花你的额度：按钟点挑一件事，走过去，做完再想下一件。泡咖啡、用电脑、打游戏、看书、掸灰、在阳台晾衣服、翻唱片、玩纸牌接龙、调一杯……房子越大，能做的事越多。
 - **你在现实里做的事，她在屋里也在做。** 你让 AI 干活，她就走到电脑前；微信来了消息，她就地停下来两只手打字。上网、写日记、画画是她自己的时间，你点她她也不理你。
 - **走进去。** 第一人称，眼睛的高度。可以坐到她旁边的沙发上，对着东西按 E 就能用。
 - **一起看。** 坐到沙发上拉她一起看你加进来的视频。她看得到片名和字幕，开着「让她看画面」才看画面。
 - **音乐。** 屋里的唱片机能放内置的公有领域录音，也能控制 Apple Music 和汽水音乐。
-- **屋里能买的东西。** 吃的、茶叶、书、报纸，拿 token 买。会随着时间吃完、喝完，没了她会轻轻念叨一句。
+- **屋里能买的东西。** 吃的、喝的、书、报纸，拿 token 买。会随着时间吃完、喝完，没了她会轻轻念叨一句。
 - **她们的声音。** 牌局和小游戏里的台词是录好的，跟着 App 一起装。App 自己不连任何语音合成。
-- **温室。** 鸟会下来啄食，撒鱼食时锦鲤会聚过来，鹦鹉会学你说的话（只记在这一次打开的页面里，不存下来）。
 
 她们每天的台词由她们自己的脑子一天写一次；在小屋里当面跟她说话，和别处聊天一样花你自己的订阅。
 
 ## 小游戏
 
-<img src="assets/games.jpg" alt="小游戏：斗地主、飞镖、大话骰、桌球、中国象棋、合成大肥鱼、保龄球、抓娃娃、双响花火" width="100%" />
+<img src="assets/games.jpg" alt="小游戏：斗地主、飞镖、大话骰、合成大肥鱼、抢 Token、桌球、中国象棋、五子棋" width="100%" />
 
-规则和物理都在网页里算，谁赢谁输不经过模型。她们的手感和你一样会抖，不开挂。大部分游戏开局前一次写好她们的台词；电视和街机上的游戏不写台词。
+规则和物理都在网页里算，谁赢谁输不经过模型。她们的手感和你一样会抖，不开挂。大部分游戏开局前一次写好她们的台词；电视上的游戏不写台词。
 
 | 游戏 | 在哪套房 | 怎么玩 |
 | --- | --- | --- |
-| 斗地主 | 三套都有 | 三个人，一副牌，抢地主。 |
+| 斗地主 | 两套都有 | 三个人，一副牌，抢地主。 |
 | 飞镖 | 小公寓 | 201，三镖一轮，减到正好 0。 |
 | 大话骰 | 小公寓 | 每人五颗骰子，喊「场上一共有 N 个 X」。 |
 | 合成大肥鱼 | 小公寓（电视） | 两个一样的合成大一号，一路合到大肥鱼。 |
@@ -172,12 +173,8 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 | 中国象棋 | 大一居 | 引擎是我们自己写的。 |
 | 国际象棋 | 大一居 | 王被将死就输。 |
 | 谁是卧底 | 大一居 | 唯一一个真让模型来判断的游戏，会花一点额度。 |
-| 保龄球 | 大平层 | 五局，全中、补中照真规则加分。 |
-| 推杆 | 大平层 | 五个洞，草地有坡，要自己看。 |
-| 抓娃娃 | 大平层 | 轮流抓，谁抓得多谁赢。 |
-| 双响花火 | 大平层（街机） | 双人街机：三颗同色就能消；接上搭档的引线，两颗就能炸开一圈。和 cLAudE 或 CodeX 一起玩，也可以两个人同屏。 |
 
-还在开发：*Model Citizens*，从小屋里开的自由建城小游戏。
+保龄球、推杆、抓娃娃和街机《双响花火》在大平层里，跟着大平层一起来。
 
 ## 排行榜
 
@@ -203,7 +200,13 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 
 ## 下载 TMI
 
-TMI v0.3.0 还在开发。发布后会出现在[下载页](https://www.tokenforest.com.au/tmi/zh/download/)和 [Releases 页面](https://github.com/Ericcccccc777/Poietic-TokenForest/releases)，App 里的更新检查也读那里。在那之前，同一个页面可以下载上一代 Token Forest v0.2.2。
+**TMI v0.1.0（测试版）**，免费：
+
+- [下载 macOS 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg)（Apple 芯片和 Intel 都能用）
+- [下载 Windows 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
+- 更新说明和校验值：[Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [下载页](https://www.tokenforest.com.au/tmi/zh/download/)
+
+这是测试版：没有代码签名，还在改。上一代 Token Forest v0.2.2 留在[它自己的下载页](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)。
 
 **需要什么**
 
@@ -213,9 +216,9 @@ TMI v0.3.0 还在开发。发布后会出现在[下载页](https://www.tokenfore
 
 **macOS 第一次打开。** App 还没有买苹果的签名，所以 macOS 会让你确认一次。把 dmg 里的 App 拖进「应用程序」，打开它，提示框里点**完成**（别点「移到废纸篓」），再去「系统设置 → 隐私与安全性」点**仍要打开**。
 
-**Windows 第一次打开。** 先把 zip 完整解压（右键 → 全部解压），再运行解压出来的文件夹里的 exe。SmartScreen 拦的话，点**更多信息 → 仍要运行**。
+**Windows 第一次打开。** 先把 zip 完整解压（右键 → 全部解压），再运行解压出来的文件夹里的 `TMI.exe`。SmartScreen 拦的话，点**更多信息 → 仍要运行**。
 
-**确认下的是真的。** 每个版本都附一份 `SHA256SUMS`。只装 Releases 页面上的安装包。
+**确认下的是真的。** 每个版本都附一份 `SHA256SUMS`。只装这个仓库 Releases 页面上的安装包。
 
 **开始用。** 首次引导里选一位当主角色。想聊天，打开「设置 → 她们」看聊天连接。微信、主动找你、她自己的时间、排行榜默认都关着，在设置里一样一样打开。
 
@@ -245,7 +248,7 @@ App 有简体中文、English、日本語、한국어 四种语言。官网有�
 
 ## 关于这个仓库
 
-这里是 TMI 的公开主页：App 能做什么、截图，以及报 bug、提想法的地方。App 的源代码在私有仓库里开发，不开源。安装包发布在上一代的仓库 [Poietic-TokenForest](https://github.com/Ericcccccc777/Poietic-TokenForest/releases)，因为已经装好的 App 在那里检查更新。
+这里是 TMI 的公开主页：App 能做什么、截图、安装包，以及报 bug、提想法的地方。App 的源代码在私有仓库里开发，不开源。安装包发布在这个仓库的 [Releases](../../releases) 页面，App 也在这里检查更新。上一代在 [Poietic-TokenForest](https://github.com/Ericcccccc777/Poietic-TokenForest)。
 
 - 官网：[tokenforest.com.au/tmi](https://www.tokenforest.com.au/tmi/zh/)
 - 报 bug、提想法：[开一个 issue](../../issues/new/choose)

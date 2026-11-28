@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: TMI website · 官网 · 웹사이트
+    url: https://www.tokenforest.com.au/tmi/
+    about: Downloads, the leaderboard, the privacy notice and more.
+  - name: Email the team · 发邮件 · 이메일
+    url: mailto:contact@tokenforest.com.au
+    about: Questions, press, partnerships, or anything that doesn't fit an issue.
+  - name: Report a security issue · 报告安全问题 · 보안 문제 제보
+    url: https://www.tokenforest.com.au/tmi/en/security/
+    about: Please report privately (Security tab or email with [SECURITY] in the subject), not in a public issue.

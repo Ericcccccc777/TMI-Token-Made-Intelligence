@@ -1,0 +1,34 @@
+name: Idea · 功能建议 · 아이디어
+description: Suggest something for TMI.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve? · 想解决什么问题 · 어떤 문제를 풀고 싶나요
+      description: Tell us what's getting in your way before describing the fix.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea · 你的想法 · 아이디어
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part? · 哪一部分 · 어느 부분인가요
+      options:
+        - The characters
+        - On the desk
+        - Her Ledger
+        - Chat / WeChat
+        - Memory / Growth
+        - Her own time
+        - Her place / mini-games
+        - Leaderboard / website
+        - Something else
+    validations:
+      required: false

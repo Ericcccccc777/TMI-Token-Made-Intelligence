@@ -1,0 +1,85 @@
+name: Bug report · 报告 bug · 버그 제보
+description: Something in TMI isn't working right.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please **don't paste chat content, prompts, API keys or logs that contain private text**. A security problem? See SECURITY.md instead of opening a public issue.
+        谢谢报告。请**不要贴聊天内容、提示词、API key 或带私人内容的日志**。安全问题请看 SECURITY.md，不要开公开 issue。
+        제보 감사합니다. **대화 내용, 프롬프트, API 키, 개인적인 내용이 담긴 로그는 올리지 마세요.** 보안 문제는 공개 이슈 대신 SECURITY.md를 참고하세요.
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system · 操作系统 · 운영체제
+      options:
+        - macOS (Apple silicon)
+        - macOS (Intel)
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version · App 版本 · 앱 버전
+      description: Settings → About.
+      placeholder: e.g. v0.3.0
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part? · 哪一部分 · 어느 부분인가요
+      options:
+        - On the desk (characters, status sign, reminders)
+        - Her Ledger
+        - Chat window / stickers
+        - WeChat link
+        - Memory
+        - She reaches out
+        - Her own time / drawing
+        - Growth window
+        - Her place (3D home)
+        - Mini-games
+        - Leaderboard / website
+        - Settings / install / update
+        - Something else
+    validations:
+      required: false
+  - type: dropdown
+    id: tools
+    attributes:
+      label: Which AI tools do you use? · 你用哪些 AI 工具 · 사용하는 AI 도구
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+        - Kimi Code
+        - DeepSeek (API key)
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? · 发生了什么 · 무슨 일이 있었나요
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 复现步骤 · 재현 단계
+      placeholder: |
+        1. Open …
+        2. …
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots · 截图 · 스크린샷
+      description: Drag images here if they help. Check that they don't show private messages.
+    validations:
+      required: false

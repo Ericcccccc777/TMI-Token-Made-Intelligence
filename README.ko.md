@@ -9,7 +9,7 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · 한국어
 
 [![플랫폼](https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-macOS%20%7C%20Windows-1F1E1D)](#tmi-받기)
-[![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-v0.1.0%20%EB%B2%A0%ED%83%80-D97757)](#tmi-받기)
+[![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-v0.1.1%20%EB%B2%A0%ED%83%80-D97757)](#tmi-받기)
 [![개인정보](https://img.shields.io/badge/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EB%A1%9C%EC%BB%AC%20%EC%9A%B0%EC%84%A0-4D6BFE)](#개인정보)
 [![언어](https://img.shields.io/badge/%EC%95%B1-%ED%95%9C%EA%B5%AD%EC%96%B4%20%C2%B7%20EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E-8A7BD0)](#언어)
 [![웹사이트](https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,7 +22,7 @@ TMI는 AI로 코딩하는 사람을 위한 데스크톱 동반자 앱입니다. 
 
 당신이 쓴 토큰은 그녀들의 생활비이기도 합니다. 모아서 3D 집을 사 주면, 그 안에서 요리하고 책을 읽고 물고기 밥을 주며 당신과 게임도 합니다.
 
-> **현재 상태:** TMI v0.1.0은 첫 공개 베타이며 macOS와 Windows 버전이 있습니다([다운로드](#tmi-받기)). 이번 버전에는 스튜디오와 넓은 원베드룸, 두 집이 있고, 270㎡의 한 층 전체 집은 다음 버전에 나옵니다. 테스트 버전이라 부족한 점이 있을 수 있으니, 발견하면 [알려 주세요](../../issues/new/choose). TMI는 이전 버전인 Token Forest와 같은 리더보드를 씁니다.
+> **현재 상태:** TMI v0.1.1은 공개 베타이며 macOS와 Windows 버전이 있습니다([다운로드](#tmi-받기)). 이번 버전부터 TMI는 허락하면 스스로 업데이트합니다. 이번 버전에는 스튜디오와 넓은 원베드룸, 두 집이 있고, 270㎡의 한 층 전체 집은 다음 버전에 나옵니다. 테스트 버전이라 부족한 점이 있을 수 있으니, 발견하면 [알려 주세요](../../issues/new/choose). TMI는 이전 버전인 Token Forest와 같은 리더보드를 씁니다.
 
 ## 목차
 
@@ -200,17 +200,19 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 
 ## TMI 받기
 
-**TMI v0.1.0(베타)**, 무료입니다.
+**TMI v0.1.1(베타)**, 무료입니다.
 
-- [macOS용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (Apple 실리콘, Intel 모두 가능)
+- [macOS용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (macOS 12 이상, Apple 실리콘, Intel 모두 가능)
 - [Windows용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
 - 릴리스 노트와 체크섬: [릴리스](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [다운로드 페이지](https://www.tokenforest.com.au/tmi/en/download/)
 
-테스트 버전이라 코드 서명이 없고, 아직 바뀌는 중입니다. 이전 버전 Token Forest v0.2.2는 [원래 릴리스 페이지](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)에 그대로 있습니다.
+테스트 버전이라 코드 서명이 없고, 아직 바뀌는 중입니다.
+
+**업데이트.** 설정 → 정보에서 「업데이트 자동 확인」을 켜면 새 버전이 나왔을 때 화면 오른쪽 위에 알림이 뜹니다. 「다운로드 후 업데이트」를 누른 뒤 「지금 다시 시작」을 누르면 TMI가 새 버전으로 바뀌고 다시 열리며, 기억과 설정은 그대로 남습니다. 새 버전이 열리지 않으면 원래 버전으로 되돌립니다. 모든 버전에 저희 서명이 들어 있고, 서명이 맞지 않으면 자동으로 설치하지 않습니다. v0.1.0에서 올릴 때는 한 번 직접 설치해 주세요. 이전 버전 Token Forest v0.2.2는 [원래 릴리스 페이지](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)에 그대로 있습니다.
 
 **필요한 것**
 
-- Mac(Apple 실리콘, Intel 모두 가능) 또는 Windows PC. 위챗 연결, 받아쓰기, Apple Music 조작은 macOS에서만 됩니다.
+- macOS 12 이상의 Mac(Apple 실리콘, Intel 모두 가능) 또는 Windows PC. 위챗 연결, 받아쓰기, Apple Music 조작은 macOS에서만 됩니다.
 - 토큰 기록: 같은 컴퓨터에서 Claude Code, Codex, Kimi Code 중 하나를 사용.
 - 대화: 자신의 구독으로 `claude` 또는 `codex` CLI에 로그인. BlueGiantFish와 대화하려면 DeepSeek API 키.
 

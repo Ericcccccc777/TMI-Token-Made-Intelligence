@@ -9,7 +9,7 @@
 English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-1F1E1D)](#get-tmi)
-[![Status](https://img.shields.io/badge/status-v0.1.0%20beta-D97757)](#get-tmi)
+[![Status](https://img.shields.io/badge/status-v0.1.1%20beta-D97757)](#get-tmi)
 [![Privacy](https://img.shields.io/badge/privacy-local--first-4D6BFE)](#privacy)
 [![Languages](https://img.shields.io/badge/app-EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#languages)
 [![Website](https://img.shields.io/badge/website-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,7 +22,7 @@ TMI is a desktop companion for people who code with AI. Three small characters, 
 
 The tokens you spend are also their money. Save up and buy them a 3D home, where they cook, read, feed the fish and play games with you.
 
-> **Status:** TMI v0.1.0 is the first public beta, for macOS and Windows ([download](#get-tmi)). It has two homes, the studio and the big one-bedroom; the 270 m² full-floor flat comes in a later version. It's a test build, so expect rough edges and please [tell us what you find](../../issues/new/choose). TMI shares one leaderboard with the previous edition, Token Forest.
+> **Status:** TMI v0.1.1 is a public beta, for macOS and Windows ([download](#get-tmi)). From this version on, TMI updates itself when you say so. It has two homes, the studio and the big one-bedroom; the 270 m² full-floor flat comes in a later version. It's a test build, so expect rough edges and please [tell us what you find](../../issues/new/choose). TMI shares one leaderboard with the previous edition, Token Forest.
 
 ## Contents
 
@@ -200,17 +200,19 @@ The full [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) lists 
 
 ## Get TMI
 
-**TMI v0.1.0 (beta)** is free:
+**TMI v0.1.1 (beta)** is free:
 
-- [Download for macOS](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (Apple silicon and Intel)
+- [Download for macOS](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (macOS 12 or later, Apple silicon and Intel)
 - [Download for Windows](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
 - Release notes and checksums: [Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [download page](https://www.tokenforest.com.au/tmi/en/download/)
 
-It's a test build: unsigned, and still changing. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
+It's a test build: unsigned, and still changing.
+
+**Updating.** Turn on "Auto-check for updates" in Settings → About and a card in the top-right corner tells you when a new version is out. Press "Download and Update", then "Restart Now": TMI swaps itself for the new version and reopens, keeping your memories and settings, and goes back to the old version if the new one doesn't start. Every version carries our signature, and nothing is installed automatically if it doesn't match. Coming from v0.1.0, install v0.1.1 by hand once. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
 
 **What you need**
 
-- A Mac (Apple silicon or Intel) or a Windows PC. The WeChat link, dictation and Apple Music control are macOS only.
+- A Mac with macOS 12 or later (Apple silicon or Intel) or a Windows PC. The WeChat link, dictation and Apple Music control are macOS only.
 - To track tokens: Claude Code, Codex or Kimi Code on the same computer.
 - To chat: the `claude` or `codex` CLI signed in with your own plan, or a DeepSeek API key for BlueGiantFish.
 

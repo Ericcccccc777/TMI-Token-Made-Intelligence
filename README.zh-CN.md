@@ -9,7 +9,7 @@
 [English](README.md) · 简体中文 · [한국어](README.ko.md)
 
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows-1F1E1D)](#下载-tmi)
-[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-v0.1.0%20%E6%B5%8B%E8%AF%95%E7%89%88-D97757)](#下载-tmi)
+[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-v0.1.1%20%E6%B5%8B%E8%AF%95%E7%89%88-D97757)](#下载-tmi)
 [![隐私](https://img.shields.io/badge/%E9%9A%90%E7%A7%81-%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88-4D6BFE)](#隐私)
 [![语言](https://img.shields.io/badge/App-%E4%B8%AD%E6%96%87%20%C2%B7%20EN%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#语言)
 [![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/zh/)
@@ -22,7 +22,7 @@ TMI 是给用 AI 写代码的人做的桌面陪伴 App。三个小人各属一�
 
 你用掉的 token 也是她们过日子的钱。攒够了，给她们买一套 3D 的房子，她们会在里面做饭、看书、喂鱼，拉你一起打游戏。
 
-> **现状：** TMI v0.1.0 是第一个公开的测试版，有 macOS 和 Windows 两份（[下载](#下载-tmi)）。这一版有两套房：小公寓和大一居；270 m² 的大平层留到之后的版本。测试版难免有毛病，碰到了请[告诉我们](../../issues/new/choose)。TMI 和上一代 Token Forest 共用同一个排行榜。
+> **现状：** TMI v0.1.1 是公开的测试版，有 macOS 和 Windows 两份（[下载](#下载-tmi)）。从这一版起，TMI 能在你同意后自己更新。这一版有两套房：小公寓和大一居；270 m² 的大平层留到之后的版本。测试版难免有毛病，碰到了请[告诉我们](../../issues/new/choose)。TMI 和上一代 Token Forest 共用同一个排行榜。
 
 ## 目录
 
@@ -200,17 +200,19 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 
 ## 下载 TMI
 
-**TMI v0.1.0（测试版）**，免费：
+**TMI v0.1.1（测试版）**，免费：
 
-- [下载 macOS 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg)（Apple 芯片和 Intel 都能用）
+- [下载 macOS 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg)（macOS 12 及以上，Apple 芯片和 Intel 都能用）
 - [下载 Windows 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
 - 更新说明和校验值：[Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [下载页](https://www.tokenforest.com.au/tmi/zh/download/)
 
-这是测试版：没有代码签名，还在改。上一代 Token Forest v0.2.2 留在[它自己的下载页](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)。
+这是测试版：没有代码签名，还在改。
+
+**更新。** 在设置 → 关于里打开「自动检查更新」，有新版本时屏幕右上角会提醒你。点「下载并更新」，再点「立即重启」，TMI 会自己换成新版本、重新打开，记忆和设置都留着；新版本要是没打开，就换回原来的。每个版本都带着我们的签名，签名对不上就不会自动安装。从 v0.1.0 升上来那一次要手动装。上一代 Token Forest v0.2.2 留在[它自己的下载页](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)。
 
 **需要什么**
 
-- 一台 Mac（Apple 芯片和 Intel 都能用）或 Windows 电脑。连微信、听写、控制 Apple Music 只在 macOS 上有。
+- 一台 macOS 12 及以上的 Mac（Apple 芯片和 Intel 都能用）或 Windows 电脑。连微信、听写、控制 Apple Music 只在 macOS 上有。
 - 想记录 token：在这台电脑上使用 Claude Code、Codex 或 Kimi Code。
 - 想聊天：用自己的订阅登录 `claude` 或 `codex` 命令行；和大肥鱼聊天，填自己的 DeepSeek API key。
 

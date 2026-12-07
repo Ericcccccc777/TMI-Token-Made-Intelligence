@@ -9,7 +9,7 @@
 [English](README.md) · 简体中文 · [한국어](README.ko.md)
 
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows-1F1E1D)](#下载-tmi)
-[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-v0.1.1%20%E6%B5%8B%E8%AF%95%E7%89%88-D97757)](#下载-tmi)
+[![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-v0.1.2%20%E6%B5%8B%E8%AF%95%E7%89%88-D97757)](#下载-tmi)
 [![隐私](https://img.shields.io/badge/%E9%9A%90%E7%A7%81-%E6%9C%AC%E5%9C%B0%E4%BC%98%E5%85%88-4D6BFE)](#隐私)
 [![语言](https://img.shields.io/badge/App-%E4%B8%AD%E6%96%87%20%C2%B7%20EN%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#语言)
 [![官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/zh/)
@@ -22,9 +22,7 @@ TMI 是给用 AI 写代码的人做的桌面陪伴 App。三个小人各属一�
 
 你用掉的 token 也是她们过日子的钱。攒够了，给她们买一套 3D 的房子，她们会在里面做饭、看书、喂鱼，拉你一起打游戏。
 
-> **现状：** TMI v0.1.1 是公开的测试版，有 macOS 和 Windows 两份（[下载](#下载-tmi)）。从这一版起，TMI 能在你同意后自己更新。这一版有两套房：小公寓和大一居；270 m² 的大平层留到之后的版本。测试版难免有毛病，碰到了请[告诉我们](../../issues/new/choose)。TMI 和上一代 Token Forest 共用同一个排行榜。
-
-[查看 v0.1.2 候选版更新日志](CHANGELOG.md#中文)
+> TMI v0.1.2 是面向 macOS 和 Windows 的公开测试版。新用户会在三步欢迎指引里认识墨尼。大一居的牌桌现在可以打四人四川麻将。[下载 TMI](#下载-tmi) · [查看这版的更新日志](CHANGELOG.md#中文)
 
 ## 目录
 
@@ -93,7 +91,7 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 - **表情包和拍一拍。** 每位都有自己的一套表情包，她也会回你表情包。
 - **图片和文件。** 拖进来或者粘贴。cLAudE 和 CodeX 看得见图。
 - **语音输入。** 麦克风按钮用的是 macOS 自带的听写，App 自己不录音。
-- **连上微信**（默认关，仅 macOS）。借 WeClaw 和微信官方的 ClawBot，扫一次码，在手机微信里也能跟她说话。一次连一位，就是桌上那位。
+- **连上微信**（macOS 和 Windows 均默认关闭）。借 WeClaw 和微信官方的 ClawBot，扫一次码，在手机微信里也能跟她说话。一次连一位，就是桌上那位。
 - **她主动找你**（默认关）。一天最多几条由你定（1 到 12）。正聊着的时候她不另起话头。在 App 里，她会在屏幕右上角冒一张小条；连了微信也发到微信。她要是老用同一个套路，程序会数出来，提醒她换个说法。
 - **她能做的事**（默认全关）。她回你、自己出去逛的时候，可以给 cLAudE 和 CodeX 几样真工具：上网查、她自己的文件夹、通过微信给你发文件、画图。还可以让 cLAudE 读（不能改）你的桌面、文稿和下载文件夹。两位都永远拿不到命令行。
 
@@ -143,7 +141,7 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 | **1,000 万 token** | **1 亿 token** |
 | 一室一厅，带阳台。电视上能打游戏，墙上挂着飞镖盘。 | 两颗圆屋连着：台球室、棋牌室、卧室，吊顶上藏着一块电动幕布。 |
 
-第三套房，270 m² 的大平层（玻璃温室、保龄球道、街机都在里面），留到之后的版本。
+在大一居的牌桌上可以选**四川麻将**或**斗地主**。麻将的规则与记分在本机运行，主动问 CodeX 时才会把问题和最近的公开牌桌动作发给模型。[看官网的麻将实景和玩法](https://www.tokenforest.com.au/tmi/zh/house/#mahjong)
 
 <img src="assets/life.jpg" alt="在家里：cLAudE 窝在沙发上打掌机，CodeX 坐在餐桌边，cLAudE 站在厨房岛台边" width="100%" />
 
@@ -165,6 +163,7 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 
 | 游戏 | 在哪套房 | 怎么玩 |
 | --- | --- | --- |
+| 四川麻将「血战到底」 | 大一居 | 四人换三张、定缺，一家胡牌后其余人继续。每局四家的净分和累计积分保存在本机。 |
 | 斗地主 | 两套都有 | 三个人，一副牌，抢地主。 |
 | 飞镖 | 小公寓 | 201，三镖一轮，减到正好 0。 |
 | 大话骰 | 小公寓 | 每人五颗骰子，喊「场上一共有 N 个 X」。 |
@@ -175,8 +174,6 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 | 中国象棋 | 大一居 | 引擎是我们自己写的。 |
 | 国际象棋 | 大一居 | 王被将死就输。 |
 | 谁是卧底 | 大一居 | 唯一一个真让模型来判断的游戏，会花一点额度。 |
-
-保龄球、推杆、抓娃娃和街机《双响花火》在大平层里，跟着大平层一起来。
 
 ## 排行榜
 
@@ -202,19 +199,19 @@ App 里有自己的聊天窗，纸底墨字。她的回话一句一句冒出来�
 
 ## 下载 TMI
 
-**TMI v0.1.1（测试版）**，免费：
+**TMI v0.1.2（测试版）**，免费：
 
 - [下载 macOS 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg)（macOS 12 及以上，Apple 芯片和 Intel 都能用）
 - [下载 Windows 版](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
 - 更新说明和校验值：[Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [下载页](https://www.tokenforest.com.au/tmi/zh/download/)
 
-这是测试版：没有代码签名，还在改。
+macOS 测试版使用 ad-hoc 签名，未经 Apple 公证。Windows 包没有 Authenticode 发布者签名。App 内更新会单独验证 TMI 的 Ed25519 签名。
 
 **更新。** 在设置 → 关于里打开「自动检查更新」，有新版本时屏幕右上角会提醒你。点「下载并更新」，再点「立即重启」，TMI 会自己换成新版本、重新打开，记忆和设置都留着；新版本要是没打开，就换回原来的。每个版本都带着我们的签名，签名对不上就不会自动安装。从 v0.1.0 升上来那一次要手动装。上一代 Token Forest v0.2.2 留在[它自己的下载页](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)。
 
 **需要什么**
 
-- 一台 macOS 12 及以上的 Mac（Apple 芯片和 Intel 都能用）或 Windows 电脑。连微信、听写、控制 Apple Music 只在 macOS 上有。
+- 一台 macOS 12 及以上的 Mac（Apple 芯片和 Intel 都能用）或 Windows 电脑。两端都可单独安装 WeClaw 连微信。Windows 可在墨尼问题框调出系统语音键入。macOS 聊天可用系统听写，小屋可控制 Apple Music。
 - 想记录 token：在这台电脑上使用 Claude Code、Codex 或 Kimi Code。
 - 想聊天：用自己的订阅登录 `claude` 或 `codex` 命令行；和大肥鱼聊天，填自己的 DeepSeek API key。
 

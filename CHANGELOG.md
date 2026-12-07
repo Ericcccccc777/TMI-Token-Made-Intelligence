@@ -1,8 +1,5 @@
 # TMI v0.1.2 测试版 · Beta
 
-> v0.1.2 为待发布的测试版。当前可下载的版本见 [Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest)。
-> v0.1.2 is a release candidate. The latest available downloads are on the [Releases page](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest).
-
 ## 中文
 
 - **墨尼与首次使用。** 新安装默认在屏幕右上角显示墨尼。三步欢迎指引介绍桌面伙伴、圈选与提问。点墨尼可以直接问，也可以用系统快捷键圈选文字或图片。首次圈选会征求同意，检查附图、编辑问题后再发送给已登录的 Claude Code 或 Codex。既有用户的开关继续生效。

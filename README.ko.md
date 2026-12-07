@@ -9,7 +9,7 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · 한국어
 
 [![플랫폼](https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-macOS%20%7C%20Windows-1F1E1D)](#tmi-받기)
-[![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-v0.1.1%20%EB%B2%A0%ED%83%80-D97757)](#tmi-받기)
+[![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-v0.1.2%20%EB%B2%A0%ED%83%80-D97757)](#tmi-받기)
 [![개인정보](https://img.shields.io/badge/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EB%A1%9C%EC%BB%AC%20%EC%9A%B0%EC%84%A0-4D6BFE)](#개인정보)
 [![언어](https://img.shields.io/badge/%EC%95%B1-%ED%95%9C%EA%B5%AD%EC%96%B4%20%C2%B7%20EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E-8A7BD0)](#언어)
 [![웹사이트](https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,9 +22,7 @@ TMI는 AI로 코딩하는 사람을 위한 데스크톱 동반자 앱입니다. 
 
 당신이 쓴 토큰은 그녀들의 생활비이기도 합니다. 모아서 3D 집을 사 주면, 그 안에서 요리하고 책을 읽고 물고기 밥을 주며 당신과 게임도 합니다.
 
-> **현재 상태:** TMI v0.1.1은 공개 베타이며 macOS와 Windows 버전이 있습니다([다운로드](#tmi-받기)). 이번 버전부터 TMI는 허락하면 스스로 업데이트합니다. 이번 버전에는 스튜디오와 넓은 원베드룸, 두 집이 있고, 270㎡의 한 층 전체 집은 다음 버전에 나옵니다. 테스트 버전이라 부족한 점이 있을 수 있으니, 발견하면 [알려 주세요](../../issues/new/choose). TMI는 이전 버전인 Token Forest와 같은 리더보드를 씁니다.
-
-[v0.1.2 후보 버전 변경 내역](CHANGELOG.md#한국어)
+> TMI v0.1.2는 macOS와 Windows용 공개 베타입니다. 처음 설치하면 세 단계 안내에서 모니를 만납니다. 넓은 원베드룸 게임 테이블에서는 네 명이 쓰촨 마작을 즐길 수 있습니다. [TMI 받기](#tmi-받기) · [변경 내역](CHANGELOG.md#한국어)
 
 ## 목차
 
@@ -93,7 +91,7 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 - **스티커와 콕 찌르기.** 캐릭터마다 자기 스티커 세트가 있고, 그녀도 스티커로 답합니다.
 - **이미지와 파일.** 끌어다 놓거나 붙여 넣으면 됩니다. cLAudE와 CodeX는 이미지를 볼 수 있습니다.
 - **음성 입력.** 마이크 버튼은 macOS 기본 받아쓰기를 씁니다. 앱이 직접 녹음하지는 않습니다.
-- **위챗 연결**(기본 꺼짐, macOS 전용). WeClaw와 위챗 공식 ClawBot을 통해 QR 코드를 한 번 스캔하면 휴대폰 위챗에서도 대화할 수 있습니다. 한 번에 한 캐릭터, 책상 위에 있는 캐릭터와 연결됩니다.
+- **위챗 연결**(macOS와 Windows 모두 기본 꺼짐). WeClaw와 위챗 공식 ClawBot을 통해 QR 코드를 한 번 스캔하면 휴대폰 위챗에서도 대화할 수 있습니다. 한 번에 한 캐릭터, 책상 위에 있는 캐릭터와 연결됩니다.
 - **그녀가 먼저 말 걸기**(기본 꺼짐). 하루 최대 몇 번까지 보낼지 당신이 정합니다(1~12). 대화 중에는 새 화제를 꺼내지 않습니다. 앱에서는 화면 오른쪽 위에 작은 카드로 나타나고, 위챗을 연결했다면 위챗으로도 보냅니다. 같은 패턴을 너무 자주 쓰면 앱이 세어 두었다가 다르게 말하라고 일러 줍니다.
 - **그녀가 할 수 있는 일**(모두 기본 꺼짐). 답장할 때나 혼자 외출할 때 cLAudE와 CodeX에게 몇 가지 실제 도구를 줄 수 있습니다. 웹 검색, 자기만의 폴더, 위챗으로 파일 보내기, 그림 그리기입니다. cLAudE에게는 바탕화면·문서·다운로드 폴더를 읽게(수정은 불가) 허용할 수도 있습니다. 둘 다 셸(명령줄)은 절대 받지 않습니다.
 
@@ -143,7 +141,7 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 | **1,000만 토큰** | **1억 토큰** |
 | 방 하나와 거실, 발코니. TV로 게임을 하고, 벽에는 다트판이 있습니다. | 둥근 방 두 개가 이어진 구조. 당구장, 보드게임 방, 침실, 천장에 숨은 전동 스크린. |
 
-세 번째 집인 270㎡의 한 층 전체 집(유리 온실, 볼링 레인, 오락실)은 다음 버전에 나옵니다.
+원베드룸 테이블에서 **쓰촨 마작**이나 **더우디주**를 고르세요. 마작 규칙과 점수 계산은 내 컴퓨터에서 처리합니다. CodeX에 직접 질문할 때만 질문과 공개된 테이블 진행 상황을 보냅니다. [공식 사이트에서 마작 테이블 보기](https://www.tokenforest.com.au/tmi/en/house/#mahjong)
 
 <img src="assets/life.jpg" alt="집에서: 소파에서 게임기를 하는 cLAudE, 식탁의 CodeX, 주방 아일랜드 옆의 cLAudE" width="100%" />
 
@@ -155,7 +153,7 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 - **살 수 있는 것들.** 음식, 음료, 책, 신문을 토큰으로 삽니다. 시간이 지나면 떨어지고, 떨어지면 그녀가 조심스럽게 한마디 합니다.
 - **그녀들의 목소리.** 카드 게임과 미니게임 대사는 미리 녹음되어 앱에 들어 있습니다. 앱은 어떤 음성 합성 서비스에도 연결하지 않습니다.
 
-그날의 대사는 그녀들 각자의 두뇌가 하루에 한 번 쓰고, 집에서 그녀와 직접 이야기하는 것은 다른 대화와 마찬가지로 당신의 구독을 씁니다. *집 화면의 글자는 현재 중국어로 되어 있습니다.*
+그날의 대사는 그녀들 각자의 두뇌가 하루에 한 번 쓰고, 집에서 그녀와 직접 이야기하는 것은 다른 대화와 마찬가지로 당신의 구독을 씁니다.
 
 ## 미니게임
 
@@ -165,6 +163,7 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 
 | 게임 | 집 | 방법 |
 | --- | --- | --- |
+| 쓰촨 마작 | 넓은 원베드룸 | 네 명이 패 세 장을 교환하고 한 가지 무늬를 정합니다. 한 명이 먼저 나도 나머지는 계속하며, 자리별 점수와 누계는 내 컴퓨터에 저장됩니다. |
 | 더우디주(斗地主) | 두 집 모두 | 셋이서 카드 한 벌로 지주 자리를 놓고 경쟁하는 중국식 카드 게임. |
 | 다트 | 스튜디오 | 201점에서 시작해 한 차례에 세 발, 정확히 0으로 끝내야 합니다. |
 | 라이어 다이스 | 스튜디오 | 각자 주사위 다섯 개. "판 위에 X가 N개 있다"고 외칩니다. |
@@ -175,8 +174,6 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 | 장기(샹치) | 넓은 원베드룸 | 중국 장기. 엔진은 직접 만들었습니다. |
 | 체스 | 넓은 원베드룸 | 체크메이트당하면 집니다. |
 | 스파이 찾기(谁是卧底) | 넓은 원베드룸 | 모델이 실제로 판단하는 유일한 게임이라 한도를 조금 씁니다. |
-
-볼링, 퍼팅, 인형 뽑기, 오락기 게임 *둘이 쏘는 불꽃*은 한 층 전체 집에 있어서 그 집과 함께 나옵니다.
 
 ## 리더보드
 
@@ -202,19 +199,19 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 
 ## TMI 받기
 
-**TMI v0.1.1(베타)**, 무료입니다.
+**TMI v0.1.2(베타)**, 무료입니다.
 
 - [macOS용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (macOS 12 이상, Apple 실리콘, Intel 모두 가능)
 - [Windows용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
 - 릴리스 노트와 체크섬: [릴리스](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [다운로드 페이지](https://www.tokenforest.com.au/tmi/en/download/)
 
-테스트 버전이라 코드 서명이 없고, 아직 바뀌는 중입니다.
+macOS 베타는 ad-hoc 서명을 사용하며 Apple 공증을 받지 않았습니다. Windows 베타에는 Authenticode 게시자 서명이 없습니다. 앱 안에서 업데이트할 때는 별도의 Ed25519 서명을 검증합니다.
 
 **업데이트.** 설정 → 정보에서 「업데이트 자동 확인」을 켜면 새 버전이 나왔을 때 화면 오른쪽 위에 알림이 뜹니다. 「다운로드 후 업데이트」를 누른 뒤 「지금 다시 시작」을 누르면 TMI가 새 버전으로 바뀌고 다시 열리며, 기억과 설정은 그대로 남습니다. 새 버전이 열리지 않으면 원래 버전으로 되돌립니다. 모든 버전에 저희 서명이 들어 있고, 서명이 맞지 않으면 자동으로 설치하지 않습니다. v0.1.0에서 올릴 때는 한 번 직접 설치해 주세요. 이전 버전 Token Forest v0.2.2는 [원래 릴리스 페이지](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2)에 그대로 있습니다.
 
 **필요한 것**
 
-- macOS 12 이상의 Mac(Apple 실리콘, Intel 모두 가능) 또는 Windows PC. 위챗 연결, 받아쓰기, Apple Music 조작은 macOS에서만 됩니다.
+- macOS 12 이상의 Mac(Apple 실리콘, Intel 모두 가능) 또는 Windows PC. 두 플랫폼 모두 WeClaw를 별도로 설치하면 위챗을 연결할 수 있습니다. Windows의 모니는 시스템 음성 입력을 사용합니다. macOS 채팅은 시스템 받아쓰기를 사용하며 집에서는 Apple Music을 조작할 수 있습니다.
 - 토큰 기록: 같은 컴퓨터에서 Claude Code, Codex, Kimi Code 중 하나를 사용.
 - 대화: 자신의 구독으로 `claude` 또는 `codex` CLI에 로그인. BlueGiantFish와 대화하려면 DeepSeek API 키.
 

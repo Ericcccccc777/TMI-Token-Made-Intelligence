@@ -9,7 +9,7 @@
 English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-1F1E1D)](#get-tmi)
-[![Status](https://img.shields.io/badge/status-v0.1.1%20beta-D97757)](#get-tmi)
+[![Status](https://img.shields.io/badge/status-v0.1.2%20beta-D97757)](#get-tmi)
 [![Privacy](https://img.shields.io/badge/privacy-local--first-4D6BFE)](#privacy)
 [![Languages](https://img.shields.io/badge/app-EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#languages)
 [![Website](https://img.shields.io/badge/website-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,9 +22,7 @@ TMI is a desktop companion for people who code with AI. Three small characters, 
 
 The tokens you spend are also their money. Save up and buy them a 3D home, where they cook, read, feed the fish and play games with you.
 
-> **Status:** TMI v0.1.1 is a public beta, for macOS and Windows ([download](#get-tmi)). From this version on, TMI updates itself when you say so. It has two homes, the studio and the big one-bedroom; the 270 m² full-floor flat comes in a later version. It's a test build, so expect rough edges and please [tell us what you find](../../issues/new/choose). TMI shares one leaderboard with the previous edition, Token Forest.
-
-[v0.1.2 candidate release notes](CHANGELOG.md#english)
+> TMI v0.1.2 is a public beta for macOS and Windows. New users meet Moni in a three-step welcome guide. The one-bedroom apartment now has a four-seat Sichuan Mahjong table. [Download TMI](#get-tmi) · [Read the release notes](CHANGELOG.md#english)
 
 ## Contents
 
@@ -93,7 +91,7 @@ The app has its own chat window, drawn in ink on paper. Her replies arrive one b
 - **Stickers and nudges.** Each character has her own sticker set, and she sends some back.
 - **Images and files.** Drag them in or paste them. cLAudE and CodeX can see images.
 - **Voice input.** The microphone button uses macOS's built-in dictation. The app itself records nothing.
-- **Link WeChat** (off by default, macOS). Through WeClaw and WeChat's official ClawBot, scan once and talk to her from WeChat on your phone. WeChat links to one character at a time, the one on your desk.
+- **Link WeChat** (off by default on macOS and Windows). Through WeClaw and WeChat's official ClawBot, scan once and talk to her from WeChat on your phone. WeChat links to one character at a time, the one on your desk.
 - **She reaches out** (off by default). You set the most messages she may send a day (1–12). She won't start a new topic while you're mid-conversation. In the app she pops up a small card in the top-right corner; with WeChat linked she messages you there too. If she falls into the same pattern too often, the app counts it and nudges her to say it differently.
 - **What she can do** (all off by default). When they reply to you or go out on their own, cLAudE and CodeX can be given a few real tools: web search, a folder of her own, sending you a file over WeChat, drawing. cLAudE can also be allowed to read (not change) your Desktop, Documents and Downloads. Neither of them ever gets a shell.
 
@@ -143,7 +141,7 @@ The tokens you spend are their money. Save enough for a home and they move in, i
 | **10M tokens** | **100M tokens** |
 | One room and a lounge with a balcony. Games on the TV, a dartboard on the wall. | Two round rooms joined together: a pool room, a games room, a bedroom, and a motorised screen in the ceiling. |
 
-A third home, the 270 m² full-floor flat with a greenhouse, a bowling lane and an arcade, comes in a later version.
+At the game table, choose **Sichuan Mahjong** or **Dou Dizhu**. The rules and scoring run locally. The Mahjong table contacts CodeX only when you choose to ask a question. [See the Mahjong table on the website](https://www.tokenforest.com.au/tmi/en/house/#mahjong)
 
 <img src="assets/life.jpg" alt="At home: cLAudE on the sofa with a handheld, CodeX at the dining table, cLAudE at the kitchen island" width="100%" />
 
@@ -155,7 +153,7 @@ A third home, the 270 m² full-floor flat with a greenhouse, a bowling lane and 
 - **Things to buy.** Food, drinks, books and newspapers, paid for in tokens. They run out over time, and she'll mention it, gently.
 - **Their voices.** Lines in the card game and mini-games are pre-recorded and ship with the app. The app doesn't connect to any speech service.
 
-Their daily lines are written once a day by their own brains, and talking to them in the house uses your plan like any other chat. *The house's on-screen text is currently in Chinese.*
+Their daily lines are written once a day by their own brains, and talking to them in the house uses your plan like any other chat.
 
 ## Mini-games
 
@@ -165,6 +163,7 @@ Rules and physics run in the page, and no model decides who wins. Their aim wobb
 
 | Game | Home | How it plays |
 | --- | --- | --- |
+| Sichuan Mahjong | Big one-bedroom | Four seats exchange three tiles and each declares a missing suit. Play continues after the first win. The scorebook keeps each seat’s net points and running total locally. |
 | Dou Dizhu | Both homes | Three players, one deck, bid to be the landlord. |
 | Darts | Studio | 201, three darts a turn, finish on exactly zero. |
 | Liar's Dice | Studio | Five dice each. Call "there are N of X on the table". |
@@ -175,8 +174,6 @@ Rules and physics run in the page, and no model decides who wins. Their aim wobb
 | Xiangqi | Big one-bedroom | Chinese chess, on an engine we wrote ourselves. |
 | Chess | Big one-bedroom | Checkmate and you lose. |
 | Who's the Spy | Big one-bedroom | The one game where a model really makes the calls, so it uses a little quota. |
-
-Bowling, putting, the claw machine and the arcade game *Firework Duet* live in the full-floor flat and arrive with it.
 
 ## Leaderboard
 
@@ -202,19 +199,19 @@ The full [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) lists 
 
 ## Get TMI
 
-**TMI v0.1.1 (beta)** is free:
+**TMI v0.1.2 (beta)** is free:
 
 - [Download for macOS](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (macOS 12 or later, Apple silicon and Intel)
 - [Download for Windows](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
 - Release notes and checksums: [Releases](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases) · [download page](https://www.tokenforest.com.au/tmi/en/download/)
 
-It's a test build: unsigned, and still changing.
+The macOS beta uses an ad-hoc signature and has no Apple notarization. The Windows beta has no Authenticode publisher signature. TMI checks the separate Ed25519 signature for in-app updates.
 
-**Updating.** Turn on "Auto-check for updates" in Settings → About and a card in the top-right corner tells you when a new version is out. Press "Download and Update", then "Restart Now": TMI swaps itself for the new version and reopens, keeping your memories and settings, and goes back to the old version if the new one doesn't start. Every version carries our signature, and nothing is installed automatically if it doesn't match. Coming from v0.1.0, install v0.1.1 by hand once. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
+**Updating.** Turn on "Auto-check for updates" in Settings → About and a card in the top-right corner tells you when a new version is out. Press "Download and Update", then "Restart Now": TMI swaps itself for the new version and reopens, keeping your memories and settings, and goes back to the old version if the new one doesn't start. Every version carries our signature, and nothing is installed automatically if it doesn't match. If you use v0.1.0, install v0.1.2 manually once. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
 
 **What you need**
 
-- A Mac with macOS 12 or later (Apple silicon or Intel) or a Windows PC. The WeChat link, dictation and Apple Music control are macOS only.
+- A Mac with macOS 12 or later (Apple silicon or Intel) or a Windows PC. Both platforms support WeChat with a separate WeClaw installation. On Windows, Moni can open system voice typing. On macOS, chat uses system dictation and the house can control Apple Music.
 - To track tokens: Claude Code, Codex or Kimi Code on the same computer.
 - To chat: the `claude` or `codex` CLI signed in with your own plan, or a DeepSeek API key for BlueGiantFish.
 

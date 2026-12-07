@@ -24,6 +24,8 @@ The tokens you spend are also their money. Save up and buy them a 3D home, where
 
 > **Status:** TMI v0.1.1 is a public beta, for macOS and Windows ([download](#get-tmi)). From this version on, TMI updates itself when you say so. It has two homes, the studio and the big one-bedroom; the 270 m² full-floor flat comes in a later version. It's a test build, so expect rough edges and please [tell us what you find](../../issues/new/choose). TMI shares one leaderboard with the previous edition, Token Forest.
 
+[v0.1.2 candidate release notes](CHANGELOG.md#english)
+
 ## Contents
 
 - [Meet the cast](#meet-the-cast)

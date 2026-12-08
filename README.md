@@ -9,7 +9,7 @@
 English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-1F1E1D)](#get-tmi)
-[![Status](https://img.shields.io/badge/status-v0.1.2%20beta-D97757)](#get-tmi)
+[![Status](https://img.shields.io/badge/status-v0.1.3%20beta-D97757)](#get-tmi)
 [![Privacy](https://img.shields.io/badge/privacy-local--first-4D6BFE)](#privacy)
 [![Languages](https://img.shields.io/badge/app-EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E%20%C2%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-8A7BD0)](#languages)
 [![Website](https://img.shields.io/badge/website-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,7 +22,7 @@ TMI is a desktop companion for people who code with AI. Three small characters, 
 
 The tokens you spend are also their money. Save up and buy them a 3D home, where they cook, read, feed the fish and play games with you.
 
-> TMI v0.1.2 is a public beta for macOS and Windows. New users meet Moni in a three-step welcome guide. The one-bedroom apartment now has a four-seat Sichuan Mahjong table. [Download TMI](#get-tmi) · [Read the release notes](CHANGELOG.md#english)
+> **TMI v0.1.3 for macOS and Windows.** Play six-fan Sichuan Mahjong with three distinct opponents, follow each payment and explore your companion’s illustrated research journal. [Download TMI](#get-tmi) · [Release notes](CHANGELOG.md#english)
 
 ## Contents
 
@@ -68,7 +68,10 @@ Each character comes with a few personality bases. You can tune how she talks (a
 - **When your AI needs you, the sign turns black.** A permission request or a question shows a "?" so you can tell from across the room.
 - **Quota at a glance.** Double-click her for your token total and your Claude and Codex 5-hour and weekly limits. At 90%, she holds up a low-quota sign once.
 - **When the run finishes, she hangs up a ✓.**
+- Weekday, weekend and night outfits have new frames for sitting, walking, writing and handing things to each other. You can grab a visible shoe without losing the drag at the edge of the Dock or taskbar.
 - Idle characters act out little scenes together, and on holidays a Christmas tree, a lantern or a mooncake turns up on the desk.
+
+On macOS, Moni responds to the pointer again after switching full-screen Spaces. If Claude Code or Codex needs you to sign in, Moni shows the terminal command to use.
 
 ## Her Ledger
 
@@ -126,6 +129,8 @@ Off by default. Turn it on and she spends part of the day on her own:
 
 Each character has a question she spends months on: cLAudE asks what it means to be even, CodeX what it means to be done, and BlueGiantFish what it means to be full.
 
+- Open **Growth → Goals → Research journal** to revisit eight stages of her reasoning. cLAudE keeps a book of fables, CodeX a circuit journal, and BlueGiantFish an indigo cloth. Select an illustration to read the original note.
+
 - What she reads and what you talk about become material. She sorts it weekly and writes a chapter every four weeks.
 - The Growth window shows how far she's got: her current view, the evidence and counterexamples, and what she still wants to know. You can quiz her, teach her, or talk it through with her.
 - You can change her question.
@@ -141,7 +146,11 @@ The tokens you spend are their money. Save enough for a home and they move in, i
 | **10M tokens** | **100M tokens** |
 | One room and a lounge with a balcony. Games on the TV, a dartboard on the wall. | Two round rooms joined together: a pool room, a games room, a bedroom, and a motorised screen in the ceiling. |
 
-At the game table, choose **Sichuan Mahjong** or **Dou Dizhu**. The rules and scoring run locally. The Mahjong table contacts CodeX only when you choose to ask a question. [See the Mahjong table on the website](https://www.tokenforest.com.au/tmi/en/house/#mahjong)
+The menus, games and subtitles in both apartments follow the app’s Chinese, English, Japanese or Korean setting. A match or film can finish before the language changes.
+
+At the one-bedroom table, choose **Sichuan Mahjong** or **Dou Dizhu**. cLAudE will push for a kong, CodeX tracks live tiles and BlueGiantFish holds out for pairs. In Dou Dizhu you can hover over their names to see their styles. Mahjong scoring runs on your device. Asking CodeX a question shares your message and recent public moves. [Explore the table](https://www.tokenforest.com.au/tmi/en/house/#mahjong)
+
+<img src="assets/mahjong.en.jpg" alt="Sichuan Mahjong in TMI v0.1.3 with four seats, illustrated opponents and live scores" width="100%" />
 
 <img src="assets/life.jpg" alt="At home: cLAudE on the sofa with a handheld, CodeX at the dining table, cLAudE at the kitchen island" width="100%" />
 
@@ -163,7 +172,7 @@ Rules and physics run in the page, and no model decides who wins. Their aim wobb
 
 | Game | Home | How it plays |
 | --- | --- | --- |
-| Sichuan Mahjong | Big one-bedroom | Four seats exchange three tiles and each declares a missing suit. Play continues after the first win. The scorebook keeps each seat’s net points and running total locally. |
+| Sichuan Mahjong | Big one-bedroom | Exchange three and declare a missing suit. The blood-battle game runs to six fan. See live scores and separate tile and voice controls, then reveal all four hands and inspect each payment. |
 | Dou Dizhu | Both homes | Three players, one deck, bid to be the landlord. |
 | Darts | Studio | 201, three darts a turn, finish on exactly zero. |
 | Liar's Dice | Studio | Five dice each. Call "there are N of X on the table". |
@@ -199,7 +208,7 @@ The full [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) lists 
 
 ## Get TMI
 
-**TMI v0.1.2 (beta)** is free:
+**TMI v0.1.3 (beta)** is free:
 
 - [Download for macOS](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (macOS 12 or later, Apple silicon and Intel)
 - [Download for Windows](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)
@@ -207,7 +216,7 @@ The full [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) lists 
 
 The macOS beta uses an ad-hoc signature and has no Apple notarization. The Windows beta has no Authenticode publisher signature. TMI checks the separate Ed25519 signature for in-app updates.
 
-**Updating.** Turn on "Auto-check for updates" in Settings → About and a card in the top-right corner tells you when a new version is out. Press "Download and Update", then "Restart Now": TMI swaps itself for the new version and reopens, keeping your memories and settings, and goes back to the old version if the new one doesn't start. Every version carries our signature, and nothing is installed automatically if it doesn't match. If you use v0.1.0, install v0.1.2 manually once. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
+**Updating.** Turn on "Auto-check for updates" in Settings → About and a card in the top-right corner tells you when a new version is out. Press "Download and Update", then "Restart Now": TMI swaps itself for the new version and reopens, keeping your memories and settings, and goes back to the old version if the new one doesn't start. Every version carries our signature, and nothing is installed automatically if it doesn't match. If you use v0.1.0, install v0.1.3 manually once. The previous edition, Token Forest v0.2.2, stays on [its own releases page](https://github.com/Ericcccccc777/Poietic-TokenForest/releases/tag/v0.2.2).
 
 **What you need**
 

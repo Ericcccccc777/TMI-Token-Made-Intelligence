@@ -9,7 +9,7 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · 한국어
 
 [![플랫폼](https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-macOS%20%7C%20Windows-1F1E1D)](#tmi-받기)
-[![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-v0.1.2%20%EB%B2%A0%ED%83%80-D97757)](#tmi-받기)
+[![상태](https://img.shields.io/badge/%EC%83%81%ED%83%9C-v0.1.3%20%EB%B2%A0%ED%83%80-D97757)](#tmi-받기)
 [![개인정보](https://img.shields.io/badge/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EB%A1%9C%EC%BB%AC%20%EC%9A%B0%EC%84%A0-4D6BFE)](#개인정보)
 [![언어](https://img.shields.io/badge/%EC%95%B1-%ED%95%9C%EA%B5%AD%EC%96%B4%20%C2%B7%20EN%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%E6%97%A5%E6%9C%AC%E8%AA%9E-8A7BD0)](#언어)
 [![웹사이트](https://img.shields.io/badge/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-tokenforest.com.au%2Ftmi-A9492A)](https://www.tokenforest.com.au/tmi/en/)
@@ -22,7 +22,7 @@ TMI는 AI로 코딩하는 사람을 위한 데스크톱 동반자 앱입니다. 
 
 당신이 쓴 토큰은 그녀들의 생활비이기도 합니다. 모아서 3D 집을 사 주면, 그 안에서 요리하고 책을 읽고 물고기 밥을 주며 당신과 게임도 합니다.
 
-> TMI v0.1.2는 macOS와 Windows용 공개 베타입니다. 처음 설치하면 세 단계 안내에서 모니를 만납니다. 넓은 원베드룸 게임 테이블에서는 네 명이 쓰촨 마작을 즐길 수 있습니다. [TMI 받기](#tmi-받기) · [변경 내역](CHANGELOG.md#한국어)
+> **macOS 및 Windows용 TMI v0.1.3 공개 베타.** 각자 다른 전략을 쓰는 세 친구와 최대 6판의 쓰촨 마작을 즐기고 점수 내역을 확인하세요. 성장 창에서는 각자의 그림 연구 일지를 펼쳐 볼 수 있습니다. [TMI 받기](#tmi-받기) · [변경 내역](CHANGELOG.md#한국어)
 
 ## 목차
 
@@ -68,7 +68,10 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 - **AI가 당신을 기다리면 팻말이 검게 바뀝니다.** 권한 요청이나 질문이 오면 "?"가 뜬 검은 팻말이 되어 멀리서도 알아볼 수 있습니다.
 - **한도도 한눈에.** 더블클릭하면 토큰 합계와 Claude, Codex의 5시간·주간 한도가 보입니다. 90%에 이르면 한도 부족 팻말을 한 번 들어 줍니다.
 - **작업이 끝나면 "✓"를 걸어 둡니다.**
+- 평일·주말·밤 의상에 앉고 일어서기, 걷기, 글쓰기, 물건 주고받기 동작을 추가했습니다. 발끝을 잡고 Dock이나 작업 표시줄 가장자리까지 끌 수 있습니다.
 - 둘 다 한가하면 짧은 상황극을 하고, 명절에는 책상 위에 크리스마스트리나 등롱, 월병이 나타납니다.
+
+macOS 전체 화면에서 돌아오면 모니가 다시 마우스에 반응합니다. Claude Code나 Codex 로그인이 필요하면 터미널에서 실행할 명령을 알려 줍니다.
 
 ## 그녀의 장부
 
@@ -126,6 +129,8 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 
 캐릭터마다 몇 달씩 붙들고 있는 질문이 하나 있습니다. cLAudE는 셈이 끝났다는 게 무엇인지, CodeX는 다 됐다는 게 무엇인지, BlueGiantFish는 배부르다는 게 무엇인지 생각합니다.
 
+- **성장 → 목표 → 연구 일지**에서 여덟 단계의 생각을 되짚고 그림을 눌러 원래 기록을 읽을 수 있습니다. cLAudE는 우화집, CodeX는 회로 일지, BlueGiantFish는 쪽빛 무늬 천에 적습니다.
+
 - 그녀가 읽은 것과 당신과 나눈 이야기가 재료가 됩니다. 매주 한 번 정리하고, 4주마다 한 장(章)을 씁니다.
 - 성장 창에서 그녀가 어디까지 생각했는지 볼 수 있습니다. 지금의 생각, 근거와 반례, 아직 풀지 못한 부분이 함께 나옵니다. 시험을 내거나, 가르치거나, 그 질문에 대해 함께 이야기할 수 있습니다.
 - 그녀의 질문은 바꿀 수 있습니다.
@@ -141,7 +146,11 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 | **1,000만 토큰** | **1억 토큰** |
 | 방 하나와 거실, 발코니. TV로 게임을 하고, 벽에는 다트판이 있습니다. | 둥근 방 두 개가 이어진 구조. 당구장, 보드게임 방, 침실, 천장에 숨은 전동 스크린. |
 
-원베드룸 테이블에서 **쓰촨 마작**이나 **더우디주**를 고르세요. 마작 규칙과 점수 계산은 내 컴퓨터에서 처리합니다. CodeX에 직접 질문할 때만 질문과 공개된 테이블 진행 상황을 보냅니다. [공식 사이트에서 마작 테이블 보기](https://www.tokenforest.com.au/tmi/en/house/#mahjong)
+두 집의 메뉴와 게임, 자막은 중국어·영어·일본어·한국어 설정을 따릅니다. 게임이나 영화를 즐기는 중이면 끝난 뒤 언어가 바뀝니다.
+
+원베드룸 테이블에서 **쓰촨 마작**이나 **더우디주**를 고르세요. cLAudE는 깡을 노리고, CodeX는 남은 패를 세고, BlueGiantFish는 칠대자를 노립니다. 더우디주에서는 상대 이름에 마우스를 올리면 성향을 볼 수 있습니다. 마작 점수는 이 기기에서 계산합니다. CodeX에 직접 질문할 때만 질문과 공개된 수를 보냅니다. [공식 사이트에서 마작 테이블 보기](https://www.tokenforest.com.au/tmi/en/house/#mahjong)
+
+<img src="assets/mahjong.ko.jpg" alt="TMI v0.1.3 쓰촨 마작 화면의 네 자리, 만화 표정과 실시간 점수" width="100%" />
 
 <img src="assets/life.jpg" alt="집에서: 소파에서 게임기를 하는 cLAudE, 식탁의 CodeX, 주방 아일랜드 옆의 cLAudE" width="100%" />
 
@@ -163,7 +172,7 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 
 | 게임 | 집 | 방법 |
 | --- | --- | --- |
-| 쓰촨 마작 | 넓은 원베드룸 | 네 명이 패 세 장을 교환하고 한 가지 무늬를 정합니다. 한 명이 먼저 나도 나머지는 계속하며, 자리별 점수와 누계는 내 컴퓨터에 저장됩니다. |
+| 쓰촨 마작 | 넓은 원베드룸 | 패 세 장을 교환하고 한 가지 무늬를 정합니다. 최대 6판으로 계산하며 네 자리의 점수가 실시간으로 바뀝니다. 패 소리와 음성을 따로 조절하고 끝나면 네 사람의 손패와 정산 내역을 볼 수 있습니다. |
 | 더우디주(斗地主) | 두 집 모두 | 셋이서 카드 한 벌로 지주 자리를 놓고 경쟁하는 중국식 카드 게임. |
 | 다트 | 스튜디오 | 201점에서 시작해 한 차례에 세 발, 정확히 0으로 끝내야 합니다. |
 | 라이어 다이스 | 스튜디오 | 각자 주사위 다섯 개. "판 위에 X가 N개 있다"고 외칩니다. |
@@ -199,7 +208,7 @@ Kimi, GLM, Gemini를 쓰면 KiMi(키미), ZeeFox(Z여우), GemiNyan(제미냥)�
 
 ## TMI 받기
 
-**TMI v0.1.2(베타)**, 무료입니다.
+**TMI v0.1.3(베타)**, 무료입니다.
 
 - [macOS용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-macos.dmg) (macOS 12 이상, Apple 실리콘, Intel 모두 가능)
 - [Windows용 다운로드](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/latest/download/TokenForest-windows.zip)

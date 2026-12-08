@@ -7,6 +7,7 @@
 - **小屋和语言。** 小公寓和大一居的菜单、游戏和字幕跟随中、英、日、韩四种界面语言。对局或观影结束后再切换。修复读取部分 M4A 歌曲信息时卡住的问题。
 - **桌面伙伴与墨尼。** 工作日、周末和夜间服装补上起身、落座、走路、写字和递接物品的动作。从鞋尖拖动、多人点选与屏幕底边的右键响应更准确。macOS 切换全屏空间后墨尼会恢复悬停反馈。Claude Code 或 Codex 需要重新登录时，墨尼会给出相应命令。
 - **成长与画画。** 在「成长 → 目标 → 研究手记」按记录回看八个研究阶段。cLAudE 有寓言书，CodeX 有赛博手记，大肥鱼有蓝印花布。画画会轮换题材、视角与画法，参考自己近两周的画记，减少重复。
+- **Windows。** 桌宠和小屋同时调用模型时，用量账本可完整记录每笔调用。英文设置页的六个页签也能完整显示。
 - **安装与更新。** 安装版右键菜单收起了开发用的「演示」。小屋、麻将、成长和记忆环随包提供编译后的离线资源，保留已有记忆、购房记录和积分。v0.1.1 或 v0.1.2 可从「设置 → 关于」更新。
 
 ## English
@@ -16,6 +17,7 @@
 - **At home.** Both apartments follow the app’s Chinese, English, Japanese or Korean language setting for menus, games and subtitles. A match or film can finish before the language changes. Fixed a stall when reading tags in some M4A music files.
 - **On the desktop.** Weekday, weekend and night outfits gain transitions for standing, sitting, walking, writing and passing objects. Dragging from a shoe and right-clicking a companion near the Dock or taskbar are more reliable. Moni recovers hover feedback after switching macOS Spaces and shows the login command when Claude Code or Codex needs it.
 - **Growth and art.** Revisit eight research stages in each companion’s illustrated journal, from cLAudE’s book of fables to CodeX’s circuit journal and BlueGiantFish’s indigo cloth. Daily artwork rotates subjects, viewpoints and media, taking the last two weeks of drawings into account.
+- **Windows.** Model calls from the desktop and the home now record their usage reliably when they run at the same time. All six English settings tabs fit in the window.
 - **Distribution.** The installer omits the developer Demo menu. The home, table, Growth and memory ring use compiled offline resources. Purchases, memories and scores carry forward. Update from v0.1.1 or v0.1.2 in Settings → About.
 
 ## 日本語
@@ -24,6 +26,7 @@
 - **対戦相手と部屋。** 麻雀と闘地主では3人の打ち方が異なります。闘地主は相手の名前にポインターを置くと傾向が分かり、結果画面で倍付けの内訳も見られます。2つの部屋のメニュー、ゲーム、字幕は中国語、英語、日本語、韓国語に対応しました。一部の M4A の曲情報を読む際に止まる問題も修正しました。
 - **デスクトップとモニ。** 3種類の衣装で立ち座りや歩行、筆記、物の受け渡しが滑らかになりました。足元からのドラッグや右クリックの判定を改善しました。macOS のフルスクリーンから戻るとモニのホバー表示が復帰します。CLI の再ログインが必要なときはコマンドを表示します。
 - **成長と絵。** 寓話の本、サイバー手帳、藍染めの布を開いて、各キャラクターの研究を8段階で振り返れます。日々の絵は最近2週間の記録を参考に、主題や構図、画材を変えます。
+- **Windows。** デスクトップと部屋で同時にモデルを使った場合も、各呼び出しの使用量が記録されます。英語設定の6つのタブがすべて収まるようになりました。
 - **配布版。** 右クリックの開発用デモを整理し、部屋・麻雀・成長・記憶リングをコンパイル済みのオフライン素材で配布します。購入履歴、記憶、点数を引き継ぎます。v0.1.1 と v0.1.2 は「設定 → 情報」から更新できます。
 
 ## 한국어
@@ -32,6 +35,7 @@
 - **카드 친구와 집.** 마작과 더우디주에서 세 친구가 서로 다른 전략을 씁니다. 더우디주 상대 이름에 마우스를 올리면 성향을 볼 수 있고, 결과 만화에서 배수와 점수 내역을 펼칠 수 있습니다. 두 집의 메뉴, 게임, 자막은 중국어·영어·일본어·한국어를 지원합니다. 일부 M4A 곡 정보를 읽다가 멈추는 문제를 고쳤습니다.
 - **데스크톱과 모니.** 평일·주말·밤 의상에 일어서기, 앉기, 걷기, 글쓰기와 물건 건네기 동작을 더했습니다. 발끝에서 끌기와 화면 아래쪽 우클릭을 개선했습니다. macOS 전체 화면에서 돌아오면 모니가 다시 마우스에 반응하고, CLI 로그인이 필요할 때는 해당 명령을 알려 줍니다.
 - **성장과 그림.** 우화집, 회로 일지, 쪽빛 무늬 천에서 각 친구의 연구 과정을 여덟 단계로 되짚어 볼 수 있습니다. 그림을 그릴 때 최근 2주 기록을 참고해 소재, 시점과 화법을 바꿉니다.
+- **Windows.** 데스크톱과 집에서 모델을 동시에 호출해도 각 호출의 사용량이 기록됩니다. 영어 설정의 탭 여섯 개가 한 창에 모두 표시됩니다.
 - **설치판.** 우클릭 메뉴에서 개발용 데모를 정리했습니다. 집, 마작, 성장, 기억의 고리는 컴파일된 오프라인 리소스를 사용합니다. 기존 기억과 집, 점수가 이어집니다. v0.1.1 또는 v0.1.2는 설정 → 정보에서 업데이트할 수 있습니다.
 
 ## 安装与校验 · Installation

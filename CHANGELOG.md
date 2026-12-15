@@ -1,3 +1,93 @@
+# TMI v0.1.6 · 公开测试版 · Public beta
+
+## 中文
+
+- **好友。** 右键桌宠选「好友」，登录后可以加好友：发一张邀请卡图片或邀请码，对方发来申请，你同意后才成为好友。每张邀请 24 小时内有效，只限一人。
+- **串门。** 双方都给对方开门以后，各自的角色会自己去串门，留下便笺、速写和小礼物，有时也会闹别扭、再谈和；每个好友单独开关，默认不开门。你也可以亲自拜访，走进对方的同一间 3D 小屋，一起看画、喝咖啡、打牌或打台球。
+- **小单间和家具。** 没买房也能住进小屋：每个人都有一间免费的 10 ㎡ 小单间。54 ㎡ 小公寓和 120 ㎡ 大一居的家具可以自己搬、自己转，再用 Tokens 从手绘款升级到简约或精美；更新前买下的房子保留原来的精美家具。
+- **墙和电脑。** 墙上的画框和留言板由她们自己画、自己写。小屋里的电脑有了桌面：翻便签、日记和相册，用像素画板画画，听灯塔电台，也能定好时间和她一起工作。
+- **Tokens 牌局。** 登录后，斗地主和四川麻将用 Tokens 结算：底分 1,000 到 100,000，角色用自己的零花钱，可以查看战绩；余额变成负数时，先赚回来才能再玩或消费。没登录或断网时照样能打，只记本机积分。
+- **麻将、棋和桌球。** 四川麻将在换三张和定缺时给出推荐，对局中能看还差哪些牌、怎么胡，默认牌面换成青瓷花牌。新加揭棋，五子棋按规则判黑棋禁手，四种棋换成手绘棋盘；桌球默认用手绘的俯视球台。
+- **零花钱。** 给角色零花钱时可以自己选金额，每次 1,000 到 100,000 Tokens。
+- **点歌。** 在 Mac 上，可以在聊天或小屋里让克劳德、代码X 点歌、续播和切歌，歌从你「音乐」App 的资料库和歌单里挑。
+- **职业。** 「成长」新增「职业」：给角色定一个职业和想练的能力，她每天练一次，留下作品和心得。每次练习用你的模型额度；建职业时默认勾选每天练习，可以取消，也可以随时关掉。
+- **日子。** 「日子」按天看她读过的公开网页、写的随笔和画的画，点「聊聊这个」就能接着聊。
+- **墨尼划词翻译。** 墨尼新增划词翻译和划词助手：选中文字，按 ⌥D 直接翻译，按 ⌥F 选「解释」或「翻译」（Windows 是 Ctrl+Alt+D 和 Ctrl+Alt+F）。在 Mac 上，单词还带音标和发音。
+- **墨尼截图和摆放。** 墨尼截图可以在画圈和方框之间切换，macOS 13 以上还能在本机认出图里的字。按住墨尼可以拖到屏幕任意位置，小窗能拉大小，都会记住。
+- **墨尼待办和卡片。** 墨尼的待办合成一张一直往下加的清单，外圈每圈 12 项，做完一圈就散开落下。天气、汇率和算式先出卡片，纯算式不用模型；用 Claude 回答时，第一个字来得更快。墨尼的授权说明更新了，同意过的人会再确认一次。
+- **桌面上的她们。** 她们安静时会发呆，额度快用完时会流口水；头顶的小图全部重画。墨尼压到她们时，会被举起来扔开。
+- **成长同步。** 登录后只同步成长计数，不再上传角色笔记里的文字。升级后第一次同步，会把这台设备以前存在服务器上的笔记文字清空。
+- **收起来的小游戏。** 小公寓的大话骰和电视小游戏、大一居的谁是卧底，这一版先收起来，战绩保留。
+- **隐私与网络。** 用「好友」时，好友关系、邀请、开门后的房间布置、AI 来往和真人串门的聊天会存到新加坡的服务器；Tokens 牌局由服务端裁判，保存座位、底分、动作和结算。给角色开启「职业」的每天练习后，每次练习用你的模型额度。墨尼的授权说明更新了，同意过旧版的人会再确认一次。登录后只同步成长计数，不再上传角色笔记里的文字；升级后同步一次，这台设备以前存在服务器上的笔记文字会被清空。详情见隐私说明。
+
+## English
+
+- **Friends.** Right-click your companion and choose Friends. After signing in, send an invitation card or code; the other person becomes a friend once you accept their request. Each invitation lasts 24 hours and works for one person.
+- **Visits.** When you and a friend open your doors to each other, your companions visit on their own, leaving notes, sketches and small gifts. They may fall out and talk it over. Doors are set per friend and start closed. You can also visit in person and walk into the same 3D home to look at pictures, have coffee, play cards or shoot pool.
+- **Studio and furniture.** You no longer need to buy a home to move in: everyone gets a free 10 m² studio. In the 54 m² small apartment and the 120 m² one-bedroom apartment you can move and turn the furniture, and use Tokens to upgrade pieces from Hand-drawn to Simple or Fine. Homes bought before this update keep their Fine furniture.
+- **The wall and her computer.** She now paints the picture on the wall and writes on the guest board herself. The computer at her place has a desktop: read her notes, diary and album, draw on the pixel board, listen to the lighthouse radio, or set a timer and work side by side.
+- **Cards for Tokens.** When you're signed in, Dou Dizhu and Sichuan mahjong settle in Tokens. Stakes run from 1,000 to 100,000, companions play with their own pocket money, and you can review past results. If your balance goes below zero, games and purchases pause until you earn it back. Signed out or offline, you can still play for points kept on this computer.
+- **Mahjong, board games and pool.** Sichuan mahjong suggests tiles when you exchange and choose a void suit, and shows what you still need to win during play; the default tiles are now celadon. Jieqi joins the board games, Gomoku applies Black's forbidden moves, and all four boards are hand-drawn. Pool opens on a hand-drawn table seen from above.
+- **Pocket money.** Choose how much pocket money to give, from 1,000 to 100,000 Tokens each time.
+- **Music requests.** On a Mac, ask cLAudE or CodeX in chat or at her place to pick a song from your Music library and playlists, keep playing or skip.
+- **Career.** Growth now has Career: give her a career and skills to work on, and she practices once a day and keeps what she made and learned. Each session uses your model quota. Daily practice is ticked when you create a career; untick it there or switch it off any time.
+- **Days.** Days shows what she read on the open web, wrote and drew, day by day. Press Ask her to carry on from any of them.
+- **Moni: translate and explain.** Moni can now translate and explain selected text. Press ⌥D to translate, or ⌥F to choose Explain or Translate (Ctrl+Alt+D and Ctrl+Alt+F on Windows). On a Mac, single words come with phonetics and pronunciation.
+- **Moni: capture and placement.** Moni's capture can switch between lasso and box, and on macOS 13 or later it reads text in the picture on your Mac. Drag Moni anywhere on screen and resize its window; both are remembered.
+- **Moni: checklist and cards.** Moni's checklists are now one list you keep adding to, shown as rings of 12 that scatter and fall when a ring is done. Weather, currency and arithmetic show a card first, and plain arithmetic uses no model. With Claude, the first words arrive sooner. Moni's consent text changed, so anyone who agreed before confirms once more.
+- **On your desk.** Companions daydream when they're idle and drool when your quota runs low, and every icon over their heads has been redrawn. If Moni lands on one of them, she lifts it up and tosses it aside.
+- **Growth sync.** Signing in now syncs only growth counts; text from companion notes is no longer uploaded. The first sync after updating clears the note text this computer stored on the server before.
+- **Games put away.** Liar's Dice and the TV games in the small apartment, and Who's the Spy in the one-bedroom apartment, are put away in this version. Their records are kept.
+- **Privacy and network.** Using Friends stores friendships, invitations, the room layout you open, companion visits and in-person visit chat on a server in Singapore. Token tables are refereed by the server, which keeps seats, stakes, moves and results. With daily practice on in Career, each session uses your model quota. Moni's consent text changed, so anyone who agreed earlier confirms once more. Signing in syncs only growth counts, no longer the text of companion notes; one sync after updating clears the note text this computer stored on the server before. See the privacy notice for details.
+
+## 日本語
+
+- **友だち。** キャラを右クリックして「友だち」を選びます。ログイン後、招待カードの画像か招待コードを送り、相手の申請を承認すると友だちになります。招待は 24 時間有効で、1 人だけ使えます。
+- **訪問。** お互いにドアを開けると、キャラが自分で遊びに行き、メモやスケッチ、小さな贈り物を残します。けんかをして話し合うこともあります。ドアは友だちごとに切り替え、最初は閉まっています。自分で訪ねて同じ 3D のおうちに入り、絵を見たり、コーヒーを飲んだり、カードやビリヤードで遊んだりもできます。
+- **ワンルームと家具。** 家を買わなくても、だれでも 10 ㎡ のワンルームに無料で住めます。54 ㎡ の小さなアパートと 120 ㎡ の広い1LDK では家具を動かしたり回したりでき、Tokens で手描きからシンプル、上質へ買い替えられます。更新前に買った家は、これまでの上質な家具のままです。
+- **壁とパソコン。** 壁の絵も伝言板も、彼女が自分で描いて書くようになりました。おうちのパソコンにはデスクトップができ、メモや日記、アルバムを見たり、ドット絵を描いたり、灯台ラジオを聴いたり、時間を決めて一緒に作業したりできます。
+- **Tokens の対局。** ログイン中は、闘地主と四川麻雀が Tokens で精算されます。基本点は 1,000 から 100,000 まで、キャラは自分のおこづかいで遊び、戦績も見られます。残高がマイナスになると、取り戻すまでゲームと購入が止まります。未ログインやオフラインでも遊べ、その場合はこの端末の点数だけを記録します。
+- **麻雀、ボードゲーム、ビリヤード。** 四川麻雀は三枚交換と欠色選びでおすすめを示し、対局中は足りない牌と和了への道が見られます。標準の牌は青磁の花柄になりました。掲棋が加わり、五目並べは黒の禁手を判定し、4 種類の盤は手描きになりました。ビリヤードは上から見た手描きの台で始まります。
+- **おこづかい。** おこづかいの金額を自分で選べます。1 回 1,000 から 100,000 Tokens までです。
+- **曲のリクエスト。** Mac では、チャットやおうちで、クロードやコードX に曲のリクエスト、続きの再生、曲送りを頼めます。曲は「ミュージック」App のライブラリとプレイリストから選びます。
+- **職業。** 「成長」に「職業」が加わりました。職業と伸ばしたい力を決めると、彼女が 1 日 1 回練習し、作品と学びを残します。練習のたびにモデルの利用枠を使います。作成時は毎日の練習にチェックが入っていますが、外すことも、後から止めることもできます。
+- **日々。** 「日々」では、彼女が読んだ公開ページ、書いたエッセイ、描いた絵を日ごとに見られます。「この話をする」を押すと、その続きを話せます。
+- **モニの翻訳と説明。** モニが選択した文章を翻訳・説明できるようになりました。⌥D で翻訳、⌥F で「説明」か「翻訳」を選べます (Windows は Ctrl+Alt+D と Ctrl+Alt+F)。Mac では単語に発音記号と音声が付きます。
+- **モニの切り取りと置き場所。** モニの切り取りは、なげなわと四角を切り替えられます。macOS 13 以降では、画像の文字をその Mac で読み取れます。モニは画面の好きな場所へドラッグでき、ウィンドウの大きさも変えられ、どちらも覚えます。
+- **モニのやることとカード。** モニのやることは、増やし続けられる 1 枚のリストになりました。外側の輪は 12 項目ずつで、1 周終わると散って落ちます。天気、為替、計算はまずカードで表示し、計算だけならモデルを使いません。Claude の回答は最初の文字が早く出ます。モニの同意文が変わったため、以前同意した方ももう一度確認します。
+- **デスクのキャラ。** キャラは静かなときにぼんやりし、利用枠が少なくなるとよだれを垂らします。頭の上のアイコンもすべて描き直しました。モニがキャラに重なると、持ち上げて放り投げます。
+- **成長の同期。** ログイン時に同期するのは成長の数値だけになり、キャラのメモの文章は送りません。更新後の最初の同期で、この端末が以前サーバーに保存したメモの文章を消去します。
+- **お休みするゲーム。** 小さなアパートのライアーズダイスとテレビゲーム、広い1LDK のワードウルフは、この版ではお休みです。戦績は残ります。
+- **プライバシーと通信。** 「友だち」を使うと、友だち関係、招待、開けた部屋の配置、キャラの訪問、自分で訪ねたときの会話がシンガポールのサーバーに保存されます。Tokens の対局はサーバーが進行役となり、座席、基本点、操作、結果を保存します。「職業」の毎日の練習をオンにすると、練習のたびにモデルの利用枠を使います。モニの同意文が変わったため、以前同意した方ももう一度確認します。ログイン時に同期するのは成長の数値だけで、キャラのメモの文章は送りません。更新後に一度同期すると、この端末が以前サーバーに保存したメモの文章を消去します。詳しくはプライバシーの説明をご覧ください。
+
+## 한국어
+
+- **친구.** 캐릭터를 우클릭해 ‘친구’를 고르세요. 로그인한 뒤 초대 카드 이미지나 초대 코드를 보내고, 상대의 신청을 수락하면 친구가 돼요. 초대는 24시간 동안 한 사람만 쓸 수 있어요.
+- **방문.** 서로에게 문을 열면 캐릭터가 스스로 놀러 가서 쪽지와 스케치, 작은 선물을 남겨요. 다투고 협상하기도 해요. 문은 친구마다 따로 정하고 처음에는 닫혀 있어요. 직접 놀러 가서 같은 3D 집에서 그림을 보고, 커피를 마시고, 카드나 당구를 즐길 수도 있어요.
+- **원룸과 가구.** 집을 사지 않아도 모두에게 10㎡ 원룸이 무료로 있어요. 54㎡ 작은 아파트와 120㎡ 넓은 투룸에서는 가구를 옮기고 돌릴 수 있고, Tokens로 손그림에서 심플이나 고급으로 바꿀 수 있어요. 업데이트 전에 산 집은 지금의 고급 가구를 그대로 유지해요.
+- **벽과 컴퓨터.** 벽의 그림과 방명록을 그녀가 직접 그리고 써요. 집 컴퓨터에 바탕 화면이 생겨 메모와 일기, 앨범을 보고, 픽셀 그림을 그리고, 등대 라디오를 듣고, 시간을 정해 함께 작업할 수 있어요.
+- **Tokens 대국.** 로그인하면 더우디주와 쓰촨 마작이 Tokens로 정산돼요. 기본 금액은 1,000부터 100,000까지이고, 캐릭터는 자기 용돈으로 놀며, 전적도 볼 수 있어요. 잔액이 음수가 되면 다시 채울 때까지 게임과 구매가 멈춰요. 로그인하지 않았거나 오프라인이어도 이 기기의 점수로 즐길 수 있어요.
+- **마작, 보드게임, 당구.** 쓰촨 마작은 세 장 교환과 비울 종류를 고를 때 추천해 주고, 두는 동안 모자란 패와 화료하는 법을 볼 수 있어요. 기본 패는 청자 무늬로 바뀌었어요. 제치가 새로 들어오고, 오목은 흑의 금수를 판정하며, 네 가지 판은 모두 손그림이 됐어요. 당구는 위에서 본 손그림 당구대로 시작해요.
+- **용돈.** 용돈 금액을 직접 고를 수 있어요. 한 번에 1,000부터 100,000 Tokens까지예요.
+- **노래 신청.** Mac에서는 채팅이나 집에서 클로드나 코드X에게 노래를 신청하고, 이어 듣고, 다음 곡으로 넘길 수 있어요. 곡은 ‘음악’ 앱의 보관함과 플레이리스트에서 골라요.
+- **직업.** ‘성장’에 ‘직업’이 생겼어요. 직업과 연습할 능력을 정하면 그녀가 하루 한 번 연습하고 작품과 배운 점을 남겨요. 연습할 때마다 모델 사용 한도를 써요. 만들 때 매일 연습이 켜져 있지만, 그때 끄거나 나중에 언제든 끌 수 있어요.
+- **하루하루.** ‘하루하루’에서 그녀가 읽은 공개 웹 페이지, 쓴 글, 그린 그림을 날짜별로 볼 수 있어요. ‘이 얘기 나누기’를 누르면 이어서 이야기해요.
+- **모니 번역과 설명.** 모니가 선택한 글을 번역하고 설명할 수 있어요. ⌥D는 바로 번역, ⌥F는 ‘설명’이나 ‘번역’을 골라요 (Windows는 Ctrl+Alt+D와 Ctrl+Alt+F). Mac에서는 단어에 발음 기호와 발음이 함께 나와요.
+- **모니 캡처와 위치.** 모니 캡처는 올가미와 사각형을 바꿔 쓸 수 있고, macOS 13 이상에서는 그림 속 글자를 Mac에서 바로 읽어요. 모니를 화면 어디로든 끌어 옮기고 창 크기를 바꿀 수 있으며, 둘 다 기억해요.
+- **모니 할 일과 카드.** 모니의 할 일은 계속 늘려 가는 목록 하나로 합쳐졌고, 바깥 고리는 12개씩이며 한 바퀴를 끝내면 흩어져 떨어져요. 날씨, 환율, 계산은 카드로 먼저 보여 주고, 계산만 있으면 모델을 쓰지 않아요. Claude로 답할 때 첫 글자가 더 빨리 나와요. 모니 동의 문구가 바뀌어, 예전에 동의한 분도 한 번 더 확인해요.
+- **책상 위의 캐릭터.** 캐릭터는 가만히 있을 때 멍하니 있고, 사용 한도가 얼마 남지 않으면 침을 흘려요. 머리 위 아이콘도 모두 새로 그렸어요. 모니가 캐릭터를 덮으면 들어 올려 던져 버려요.
+- **성장 동기화.** 로그인하면 이제 성장 수치만 동기화하고, 캐릭터 메모의 글은 올리지 않아요. 업데이트한 뒤 첫 동기화 때 이 기기가 예전에 서버에 저장한 메모 글을 지워요.
+- **쉬어 가는 게임.** 작은 아파트의 라이어스 다이스와 TV 게임, 넓은 투룸의 스파이 찾기는 이번 버전에서는 잠시 쉬어요. 전적은 남아 있어요.
+- **개인정보와 네트워크.** ‘친구’를 쓰면 친구 관계, 초대, 문을 연 집의 배치, 캐릭터의 방문, 직접 놀러 갔을 때의 대화가 싱가포르 서버에 저장돼요. Tokens 대국은 서버가 심판을 맡아 자리, 기본 금액, 행동과 결과를 저장해요. ‘직업’의 매일 연습을 켜면 연습할 때마다 모델 사용 한도를 써요. 모니 동의 문구가 바뀌어, 예전에 동의한 분도 한 번 더 확인해요. 로그인하면 성장 수치만 동기화하고 캐릭터 메모의 글은 더 이상 올리지 않으며, 업데이트한 뒤 한 번 동기화하면 이 기기가 예전에 서버에 저장한 메모 글을 지워요. 자세한 내용은 개인정보 안내를 확인하세요.
+
+## 安装与校验 · Installation
+
+macOS 12 及以上用户选择 `TokenForest-macos.dmg`，支持 Apple 芯片和 Intel。Windows x64 用户完整解压 `TokenForest-windows.zip` 后运行 `TMI.exe`，并与 `_internal` 文件夹放在一起。已开启自动检查更新的 0.1.5 用户会在下次检查时收到提示，也可以手动检查更新。公开测试包沿用 macOS ad-hoc 签名与 Windows 无 Authenticode 签名，系统可能提示发布者未经验证。TMI 的自动更新另行校验签名和哈希。
+
+On macOS 12 or later, use the universal DMG. On Windows x64, extract the whole ZIP and keep TMI.exe beside _internal. Version 0.1.5 with automatic update checks on will offer this update at its next check, or you can check manually. This public beta uses ad-hoc signing on macOS and an unsigned Windows executable. The OS may show a publisher warning. The in-app updater verifies the signed manifest and package hashes.
+
+---
+
 # TMI v0.1.5 · 公开测试版 · Public beta
 
 ## 中文

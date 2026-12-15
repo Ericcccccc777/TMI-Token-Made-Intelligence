@@ -4,7 +4,7 @@
 
 ## English
 
-**Last updated 2026-12-12 · Publisher: Poietic Studio**
+**Last updated 2026-12-15 · Publisher: Poietic Studio**
 
 TMI is a proprietary desktop app whose core features run on your computer. The full [Security Policy](https://www.tokenforest.com.au/tmi/en/security/) and [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) are on the website. This file explains how to report a problem.
 
@@ -31,6 +31,9 @@ We especially want to hear about:
 - the app's local servers (her place, the local chat endpoint) answering without their token, or on anything other than `127.0.0.1`;
 - keys or tokens leaving the system keychain, or account or leaderboard tokens being exposed;
 - email accounts: account takeover, a removed device that can still reach the account, another account's private data becoming visible, a hidden account still showing on the leaderboard, or duplicate credits;
+- friends and visits: becoming friends without the request being accepted, companions visiting when both doors aren't open, a visitor reaching the host's computer, files or private chats, or one friend seeing another friend's history;
+- card tables that settle in Tokens: starting a hand without both people agreeing, moving in someone else's seat, seeing hidden cards before the hand ends, forged or duplicate payouts, or playing on while in debt;
+- Moni's text selection shortcuts: reading text when you haven't pressed the shortcut, reading more than the selection, or not putting your clipboard back;
 - leaderboard authentication or row-level-security bypass;
 - unsafe update or installer handling, or tampering with official downloads and checksums.
 
@@ -44,7 +47,7 @@ Please give us reasonable time to ship a fix before disclosing publicly. Tell us
 
 ## 简体中文
 
-**最后更新：2026-12-12 · 发布者：Poietic Studio**
+**最后更新：2026-12-15 · 发布者：Poietic Studio**
 
 TMI 是一款专有的桌面应用，核心功能在你的电脑上运行。完整的[安全政策](https://www.tokenforest.com.au/tmi/zh/security/)和[隐私说明](https://www.tokenforest.com.au/tmi/zh/privacy/)在官网上。这份文件说明怎么报告问题。
 
@@ -71,6 +74,9 @@ TMI 是一款专有的桌面应用，核心功能在你的电脑上运行。完�
 - App 的本机服务（小屋、本机聊天接口）不验口令就响应，或者监听在 `127.0.0.1` 以外；
 - key 或令牌离开了系统钥匙串，或者账号、排行榜的令牌泄露；
 - 邮箱账号：账号被接管、移除的设备仍能访问账号、能看到别的账号的私密资料、取消公开的账号仍出现在排行榜上、重复入账；
+- 好友和串门：没经同意就成了好友、没有双方开门角色就去串门、访客碰到了主人的电脑、文件或私人聊天、一位好友看到另一位好友的往来；
+- 用 Tokens 结算的牌局：没经双方同意就开局、替别人的座位出牌、终局前看到别人的暗牌、伪造或重复结算、欠款时还能继续玩；
+- 墨尼的划词快捷键：没按快捷键就读选中的文字、读了选区以外的内容、读完没有恢复剪贴板；
 - 绕过排行榜的身份验证或行级权限；
 - 更新、安装包处理不安全，或者官方下载和校验值被篡改。
 
@@ -84,7 +90,7 @@ TMI 是一款专有的桌面应用，核心功能在你的电脑上运行。完�
 
 ## 한국어
 
-**최종 수정 2026-12-12 · 게시자: Poietic Studio**
+**최종 수정 2026-12-15 · 게시자: Poietic Studio**
 
 TMI는 핵심 기능이 당신의 컴퓨터에서 실행되는 독점 데스크톱 앱입니다. 전체 [보안 정책](https://www.tokenforest.com.au/tmi/en/security/)과 [개인정보 처리방침](https://www.tokenforest.com.au/tmi/en/privacy/)은 웹사이트에 있습니다(영어·중국어). 이 파일은 문제를 제보하는 방법을 설명합니다.
 
@@ -111,6 +117,9 @@ AI 도구의 기록, 프롬프트나 대화 내용, 소스 코드, API 키나 �
 - 앱의 로컬 서버(그녀의 집, 로컬 채팅 엔드포인트)가 토큰 없이 응답하거나 `127.0.0.1` 이외의 주소에서 응답하는 경우
 - 키나 토큰이 시스템 키체인 밖으로 나가거나 계정·리더보드 토큰이 노출되는 경우
 - 이메일 계정: 계정 탈취, 제거한 기기가 계속 계정에 접근하는 경우, 다른 계정의 비공개 정보가 보이는 경우, 공개를 취소한 계정이 리더보드에 계속 보이는 경우, 중복 입금
+- 친구와 방문: 신청을 수락하지 않았는데 친구가 되는 경우, 양쪽 문이 열리지 않았는데 캐릭터가 방문하는 경우, 방문자가 주인의 컴퓨터·파일·개인 대화에 접근하는 경우, 한 친구가 다른 친구와의 기록을 보는 경우
+- Tokens로 정산하는 카드 대국: 양쪽 동의 없이 시작되는 경우, 남의 자리에서 패를 내는 경우, 끝나기 전에 상대의 패가 보이는 경우, 위조되거나 중복된 정산, 잔액이 음수인데 계속 놀 수 있는 경우
+- 모니의 글 선택 단축키: 단축키를 누르지 않았는데 선택한 글을 읽는 경우, 선택 밖의 내용을 읽는 경우, 읽은 뒤 클립보드를 되돌리지 않는 경우
 - 리더보드 인증이나 행 단위 권한(RLS)을 우회하는 경우
 - 업데이트나 설치 파일을 안전하지 않게 처리하거나, 공식 다운로드와 체크섬이 변조되는 경우
 

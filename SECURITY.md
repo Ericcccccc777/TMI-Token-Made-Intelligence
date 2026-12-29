@@ -4,7 +4,7 @@
 
 ## English
 
-**Last updated 2026-12-15 · Publisher: Poietic Studio**
+**Last updated 2026-12-28 · Publisher: Poietic Studio**
 
 TMI is a proprietary desktop app whose core features run on your computer. The full [Security Policy](https://www.tokenforest.com.au/tmi/en/security/) and [Privacy Notice](https://www.tokenforest.com.au/tmi/en/privacy/) are on the website. This file explains how to report a problem.
 
@@ -27,7 +27,8 @@ We especially want to hear about:
 - a network request that none of the features you turned on can account for. The one documented exception is the Claude quota check: with the `claude` CLI installed, once you have answered the Claude Code reminders card (or pressed "Add" or "Remove" in Settings), TMI reads your Claude quota in the background through that CLI. That check running while both quota lines are unticked, running in the background before you have answered the card, or sending anything beyond its fixed test sentence is in scope;
 - the Claude Code notification hook (macOS and Linux): writing to `~/.claude/settings.json` before you press "Add", adding the hook back after you removed it, or changing anything in that file besides its one `hooks.Notification` entry (and putting back the status-line command an older version installed);
 - her tools reaching further than you allowed: reading your files with "Read your files" off, writing outside her own folder, or running shell commands;
-- WeChat messages she starts on her own while "Let her text first" is off (a late reply to a message you sent is the one documented exception);
+- Automatic model tests while disabled, more than one automated test per signed-in CLI in 24 hours, or a test that includes personal content. Please also report a queued WeChat reply sent after disconnecting.
+- Access to your Google credentials, messages sent to Gemini outside the stated scope, or a private memory shared with a friend without your approval.
 - the app's local servers (her place, the local chat endpoint) answering without their token, or on anything other than `127.0.0.1`;
 - keys or tokens leaving the system keychain, or account or leaderboard tokens being exposed;
 - email accounts: account takeover, a removed device that can still reach the account, another account's private data becoming visible, a hidden account still showing on the leaderboard, or duplicate credits;
@@ -47,7 +48,7 @@ Please give us reasonable time to ship a fix before disclosing publicly. Tell us
 
 ## 简体中文
 
-**最后更新：2026-12-15 · 发布者：Poietic Studio**
+**最后更新：2026-12-28 · 发布者：Poietic Studio**
 
 TMI 是一款专有的桌面应用，核心功能在你的电脑上运行。完整的[安全政策](https://www.tokenforest.com.au/tmi/zh/security/)和[隐私说明](https://www.tokenforest.com.au/tmi/zh/privacy/)在官网上。这份文件说明怎么报告问题。
 
@@ -70,7 +71,8 @@ TMI 是一款专有的桌面应用，核心功能在你的电脑上运行。完�
 - 你打开的功能都解释不了的网络请求。唯一写明的例外是读 Claude 额度：装了 `claude` 命令行，又回答过 Claude Code 提醒那张卡（或在设置里点过「加上」「移除」）以后，TMI 会在后台用这个命令行读你的 Claude 额度。两项额度都不勾时还在读、回答那张卡之前就在后台读，或者带了固定测试句以外的东西，都属于受理范围；
 - Claude Code 通知钩子（macOS 和 Linux）：你点「加上」之前就写 `~/.claude/settings.json`；你移除以后又加回去；除了我们那一条 `hooks.Notification`（以及换回旧版装的状态栏命令），还改了那个文件里别的东西；
 - 她的工具越过了你允许的范围：「看你的文件」关着却读了你的文件、往她自己的文件夹以外写东西、执行命令行；
-- 「她主动找你」关着，她却自己起头发了微信（补发她没来得及回你的那一句，是唯一写明的例外）；
+- 关闭自动查型号后仍发起新一轮检查、同一命令行在 24 小时内自动试了多个型号、测试带入个人内容，或者断开微信后仍发出排队的微信补回。
+- 读取你的 Google 凭据、向 Gemini 发送说明范围以外的内容，或未经确认就把私人记忆分享给好友。
 - App 的本机服务（小屋、本机聊天接口）不验口令就响应，或者监听在 `127.0.0.1` 以外；
 - key 或令牌离开了系统钥匙串，或者账号、排行榜的令牌泄露；
 - 邮箱账号：账号被接管、移除的设备仍能访问账号、能看到别的账号的私密资料、取消公开的账号仍出现在排行榜上、重复入账；
@@ -90,7 +92,7 @@ TMI 是一款专有的桌面应用，核心功能在你的电脑上运行。完�
 
 ## 한국어
 
-**최종 수정 2026-12-15 · 게시자: Poietic Studio**
+**최종 수정 2026-12-28 · 게시자: Poietic Studio**
 
 TMI는 핵심 기능이 당신의 컴퓨터에서 실행되는 독점 데스크톱 앱입니다. 전체 [보안 정책](https://www.tokenforest.com.au/tmi/en/security/)과 [개인정보 처리방침](https://www.tokenforest.com.au/tmi/en/privacy/)은 웹사이트에 있습니다(영어·중국어). 이 파일은 문제를 제보하는 방법을 설명합니다.
 
@@ -113,7 +115,8 @@ AI 도구의 기록, 프롬프트나 대화 내용, 소스 코드, API 키나 �
 - 켜 둔 어떤 기능으로도 설명되지 않는 네트워크 요청. 문서에 적힌 유일한 예외는 Claude 한도 읽기입니다. `claude` CLI가 설치되어 있고 Claude Code 알림 카드에 답했거나 설정에서 "추가하기"나 "제거하기"를 누른 뒤에는, TMI가 그 CLI로 백그라운드에서 Claude 한도를 읽습니다. 두 한도 항목을 모두 끈 상태에서 읽거나, 카드에 답하기 전에 백그라운드에서 읽거나, 고정된 테스트 문장 외의 내용을 보내는 경우는 대상 범위입니다
 - Claude Code 알림 훅(macOS·Linux): "추가하기"를 누르기 전에 `~/.claude/settings.json`에 쓰는 경우, 제거한 뒤 다시 추가하는 경우, 그 파일에서 TMI의 `hooks.Notification` 항목 하나(와 이전 버전이 설치한 상태 표시줄 명령을 되돌리는 것) 외의 내용을 바꾸는 경우
 - 그녀의 도구가 허용한 범위를 넘는 경우: "당신의 파일 보기"가 꺼져 있는데 파일을 읽거나, 자기 폴더 밖에 쓰거나, 셸 명령을 실행하는 경우
-- "그녀가 먼저 말 걸기"가 꺼져 있는데 그녀가 먼저 위챗 메시지를 보내는 경우(당신이 보낸 메시지에 늦게 답하는 것은 문서에 적힌 유일한 예외)
+- 자동 모델 확인을 껐는데 새 검사가 시작되거나, 같은 CLI를 24시간 안에 두 번 이상 자동으로 테스트하거나, 테스트에 개인 내용이 포함된 경우. 위챗 연결을 끊은 뒤 대기 중이던 답장을 보낸 경우도 알려 주세요.
+- Google 로그인 정보를 읽거나 안내 범위를 벗어난 내용을 Gemini에 보내거나 허락 없이 개인적인 기억을 친구에게 공유한 경우
 - 앱의 로컬 서버(그녀의 집, 로컬 채팅 엔드포인트)가 토큰 없이 응답하거나 `127.0.0.1` 이외의 주소에서 응답하는 경우
 - 키나 토큰이 시스템 키체인 밖으로 나가거나 계정·리더보드 토큰이 노출되는 경우
 - 이메일 계정: 계정 탈취, 제거한 기기가 계속 계정에 접근하는 경우, 다른 계정의 비공개 정보가 보이는 경우, 공개를 취소한 계정이 리더보드에 계속 보이는 경우, 중복 입금

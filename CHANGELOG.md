@@ -1,3 +1,243 @@
+# TMI v0.1.7 · 公开测试版 · Public beta
+
+[中文](#中文) · [English](#english) · [日本語](#日本語) · [한국어](#한국어)
+
+## 中文
+
+[介绍页](README.zh-CN.md) · [查看本版附件](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/tag/v0.1.7)
+
+**从 0.1.6 升级**　到「设置 → 关于」点「检查更新」，看到 0.1.7 后按提示下载、重启。你的昵称会保留。性格旋钮和自写人设已移除，想让她记住偏好，直接在聊天里和她约好。
+
+### 第一次打开和新伙伴
+
+- **哈吉米来了。** TMI 读到 Gemini App 或 Antigravity 的本机任务状态时，哈吉米就会来桌上。Gemini App 的普通聊天不产生这类记录。想和她聊，在「设置 → 她们 → 连接」里单独登录 Antigravity 命令行（`agy`）。她能住进小屋，目前不接微信。
+- 克劳德改叫 Claudy，代码X 改叫 Codexy，四种语言都这么写。你自己给她们起的名字不变。
+- 第一次打开 TMI，会先看看这台电脑上有没有 Claude 和 Codex。两个都装了就问你常用哪个。两个都没有也可以先玩，想和蓝色大肥鱼聊就在这一页填 DeepSeek 密钥。邮箱登录放在最后，可以跳过。
+
+### 桌面动作和工作提醒
+
+- 打开 TMI 时，她从屏幕顶上掉下来。周围先变成黑白漫画，颜色再从她脚下漫开。她晕一会儿，挠挠头，坐好。第一次打开是整块屏幕，以后只在她身边一小片，越远越淡。在她旁边点一下，颜色马上恢复。不截屏，也不用你授权。
+- 闲下来，她会看报纸。Claudy 就着茶看，最后把报纸折起来做填字。Codexy 用尾巴端咖啡，打个嗝会烧掉一角。大肥鱼边看边扒饭，看见便宜眼睛就亮。把鼠标挪过去，她会抬眼看你。原来发呆时的豆豆眼去掉了。
+- Codexy 敲键盘时尾巴不再分成两股。吊在屏幕顶上往后摆时，尾巴也不会不见了。
+- 全屏时自动进入游戏模式，桌宠和提醒一起收起，用量照样记。也能从托盘手动开关。双击桌宠看账单，点外面就能收起，原来的点击照常生效。
+- 圣诞树、灯笼和月饼默认跟着她。沿桌面底边拖开，当天就留在那里。拖回脚边又会跟着她。几位坐在一起时，说话的气泡也会让开旁边的人。
+- 每个对话的进度和完成提醒分开算，Claude 桌面版也认。点完成气泡能回到对应的对话。等你拿主意时，她会挥挥手。状态牌上也看得到做到第几步、是否在重试。
+
+### 约定、记忆和 AI 用量
+
+- 在聊天里说「以后别催我睡觉」就能定下一条约定。「你们说好的」最多记 12 条，都能看能删。原来的性格旋钮和自写人设已移除。托她设提醒、安静一会儿、换衣服或打开窗口，做了什么会写在回复下面，能撤销的也能在那里撤销。
+- 「成长」分成「记忆」「手上的事」「每一天」。托 Claudy 或 Codexy 查资料、画画，做完她来找你。职业、每日练习和一直在想的问题并进「手上的事」，学到的方法留着，旧手记存成文字放在她的文件夹里。设置里重复的记忆环也收掉了。
+- 开着记忆时，聊完她会回头看一遍，每周也会留意你的习惯。主动联系有三档，连续三条没回就暂停。每天生成桌上台词会用你连接的 AI 额度，在「连接」里能关闭「每天想新的话」。
+- 自动查型号默认关闭。开启后每 24 小时至多一轮，本机已登录的 Claude Code 和 Codex 各用订阅额度试一句，优先试你选的型号。存过 DeepSeek 密钥才会读型号列表。手动检查仍可按服务逐个查。
+- **看看额度花在哪。**「设置 → TMI 用量」分列 App 聊天、回微信、自动查型号。过去一并显示为「回微信」的记录，无法辨别来源的归为「聊天（旧版）」。断开微信时，排队等待重试的微信回复也会取消。
+
+**哈吉米会用到什么？** 聊天消息和图片会发给 Google。回顾聊天、整理记忆、主动联系和准备小屋台词时，也可能发去相关对话、笔记或约定，使用你的 Gemini 额度。要停掉每日桌面台词，在「连接」里打开她的菜单，关闭「每天想新的话」。
+
+### 小屋、换装和游戏
+
+- 走进屋里，小单间望向鱼市和码头，小公寓对着往坡下弯的梧桐街，大一居三面是湖。小单间多了一扇窗和一盏台灯。加载时画面跟着窗口缩放，街角、路树、湖岸和厨房用品的位置也调整过了。
+- 四位都有新的 3D 模型。小单间住 1 位，小公寓 2 位，大一居 3 位。右上角的 ⇄ 能换人，平日、周末和夜里各选一套衣服，先在屋里试穿。四位都能陪你一起看。
+- 从「小屋」或「使用指南」进游戏。免费小单间里就能打斗地主和四川麻将，不用登录。登录后也能选「只记积分」，不动余额。两种牌桌随房子换样式。想下棋，点大一居茶几上的棋盘。飞镖会按出手力道飞，快收尾时提示投哪里。
+
+### 好友、串门和榜单
+
+- 邀请卡上写清楚了对方要做的三步。收到的人把图片发给自己的角色、拖到她身上，或在「添加好友」里点粘贴都可以，截图和裁过边的也认。还没登录就先替他收着，登录以后自动申请。有人申请、有人同意，右上角会说一声。
+- 去朋友家以前，她会先写三句可以分享的话，你挑过才会说。她们还能在信里约友谊赛，或接着画完同一张画。
+- 在「账号与榜单」里能查看四位的余额，直接给哈吉米送零花钱。账号和好友簿能选她的 8 张表情头像，榜单也能选她做主角。「在线榜单」移到左边，隐私声明移到右边。把 GitHub 徽章重新复制到 README，就能用带版本号的新链接显示 TMI。
+
+### 使用指南和右键菜单
+
+- 右键菜单重新排过。第一行就是你的账号，没登录点它就能登录。几条未读、几条好友申请直接写在旁边，没打开过的那几项写着是干什么的。托盘菜单和它一样。
+- 新增「使用指南」，从右键菜单、托盘或小屋的问号都能打开。先做的四件事带着按钮，做完自己打勾，下面是平时怎么用。
+
+### 墨尼、更新和修复
+
+- Windows 上修复了圈选后墨尼小窗打不开、在终端划词时误停命令的问题。Mac 中文界面下，墨尼的麦克风默认用本机普通话听写，右键可换回系统听写。编辑待办后点「完成」，刚改的内容会保留。
+- 从 0.1.7 起，后续版本能在后台下载。关掉更新窗口后，仍可从右键菜单、托盘或「设置 → 关于」查看进度。何时重启由你决定。
+- 修好了 Mac 上右键菜单有时自己收起、牌桌出牌卡顿和墨尼开着时退出或重启无反应的问题。关掉验证码窗口回来能接着填。记忆、笔记或成长计数读坏时先留备份。Windows 缺少 WebView2 时会告诉你去哪里安装。
+- 牌桌的自定义底分超过 100,000 Tokens 时，直接在输入处告诉你能填的范围。
+- 界面上的话重新写过一遍，四种语言一起改。出了问题，会先说发生了什么、东西还在不在，再告诉你接下来点哪里。
+
+## English
+
+[Product guide](README.md) · [Release assets](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/tag/v0.1.7)
+
+**Coming from 0.1.6?** Go to Settings → About → Check for updates. Look for 0.1.7 and follow the prompts to download and restart. Your nicknames carry over. We’ve retired the personality sliders and custom personas. Tell a companion your preferences in chat to set ground rules.
+
+### First run and a new companion
+
+- **Meet Hajimi.** She visits when TMI detects a local task from the Gemini App or Antigravity. Ordinary Gemini App chats leave no such record. To talk to her, open Settings → Cast → Connections and sign in separately to the Antigravity CLI (`agy`). She can move in with you. She doesn’t reply on WeChat yet.
+- cLAudE is now Claudy and CodeX is now Codexy, in every language. Names you gave them yourself stay as they are.
+- On first launch TMI checks for Claude and Codex and asks which you use more if it finds both. You can play without either one or enter a DeepSeek key to chat with BlueGiantFish. Email sign-in comes last and is optional.
+
+### On your desktop
+
+- When you open TMI, she drops in from the top of the screen. Everything around her turns into a black-and-white comic, then the colour spreads back from where she lands. She sits dizzy for a moment, scratches her head and settles in. The first time, it fills the whole screen. After that it’s only a small area around her, fading with distance. Click near her and the colour comes right back. TMI takes no screenshot and asks for no permission.
+- With nothing to do, she reads the newspaper. Claudy reads over a cup of tea, then folds the paper and does the crossword. Codexy holds her coffee with her tail, and one hiccup burns off a corner. BlueGiantFish eats rice while she reads, and her eyes light up at a bargain. Move the pointer close and she looks up at you. The bean-eyed daydreaming is gone.
+- Codexy’s tail no longer splits in two while she types, and it no longer disappears when she swings backwards from the top of the screen.
+- Game Mode hides companions and alerts in full screen while usage tracking continues. You can also toggle it from the tray. Double-click a companion for usage, then click outside to dismiss it. Your click still reaches its destination.
+- The Christmas tree, lantern and mooncake follow her by default. Drag one along the bottom edge to leave it there for the day. Drag it back to her feet to follow again. Speech bubbles also make room for nearby companions.
+- TMI tracks progress and completion for each conversation, including those in the Claude desktop app. Click a completion bubble to return to that conversation. She waves when she needs your input. Her status shows the step number and any retries.
+
+### Ground rules, memory and AI usage
+
+- Say “Please stop reminding me to go to bed” in chat to set a ground rule. Review or remove up to 12 under Ground rules. Personality sliders and custom personas have been retired. Ask for a reminder, quiet time, an outfit change or a window to open. Actions appear under her reply, with Undo where available.
+- Growth now has Memory, Working on and Her days. Ask Claudy or Codexy to research a topic or draw a picture. She’ll tell you when it’s ready. Working on brings together careers, daily practice and long-term questions. She keeps the methods she learned. Earlier journals are saved as text in her folder. The duplicate memory ring in Settings is gone.
+- With memory on, she looks back after a chat and checks for patterns each week. Choose how often she reaches out. She pauses after three unanswered messages. Generating desktop lines uses the connected AI service’s quota. Turn off New lines every day under Connections if you prefer.
+- Automatic model checks are off by default. If enabled, TMI checks at most once every 24 hours. It sends one test message each to Claude Code and Codex if signed in locally, using your subscription quota and prioritizing your selected model. It fetches DeepSeek’s model list only with a saved key. You can still check a provider’s models manually.
+- **See where your quota went.** Settings → TMI usage now separates App chat, WeChat replies and automatic model checks. Earlier versions grouped several kinds of chat under WeChat replies. Older entries with no known source appear under Chat (legacy). Disconnecting WeChat cancels queued WeChat retries.
+
+**What goes to Google?** Your messages and pictures to Hajimi go to Google. Reviewing chats, writing memories, reaching out and preparing lines for the house can also send relevant conversations, notes or ground rules and use your Gemini quota. To stop daily desktop lines, turn off New lines every day in her Connections menu.
+
+### Homes, outfits and games
+
+- The studio overlooks a fish market and pier, the small apartment faces a tree-lined street curving downhill, and the one-bedroom has lake views on three sides. The studio gains a window and desk lamp. The loading screen resizes with the window. Street corners, trees, shorelines and kitchenware line up more naturally.
+- All four companions have new 3D models. The studio fits one resident, the small apartment two and the one-bedroom three. Switch residents with ⇄ at the top right. Try on outfits for weekdays, weekends and evenings. All four can watch with you.
+- Start games from Her place or How to use TMI. Play Dou Dizhu and Sichuan mahjong in the free studio without signing in. Signed in, choose Points only to keep your balance unchanged. Both tables match the home. For board games, click the board in the one-bedroom. Darts respond to release speed and show where to aim for the finish.
+
+### Friends, visits and rankings
+
+- Invitation cards now spell out the three steps. Your friend can send the picture to their companion, drop it on her, or click Paste in Add friend. Screenshots and cropped copies work too. If they haven’t signed in yet, TMI keeps the invitation and sends the request afterwards. You’ll see a note when someone asks or accepts.
+- Before visiting a friend, she drafts three things she could share. You choose what she can say. Companions can also arrange a friendly match by letter or take turns finishing a drawing.
+- Account & rank shows all four balances and lets you give Hajimi pocket money. Choose from eight Hajimi avatars for your account and friends list, or feature her on the leaderboard. The leaderboard link is on the left and privacy on the right. Copy the badge into your GitHub README again to use the new versioned TMI image link.
+
+### The guide and menus
+
+- The right-click menu is rearranged. Your account is on the first line, and you can sign in from there. Unread messages and friend requests show next to each entry, and places you haven’t opened yet say what they are for. The tray menu matches.
+- Open the new guide from the right-click menu, the tray or the question mark in the house. It starts with four things to do, each with a button, and ticks them off as you go.
+
+### Moni, updates and fixes
+
+- On Windows, Moni now opens after you circle a selection. Selecting text in a terminal no longer interrupts a running command. On a Mac with TMI in Chinese, Moni defaults to on-device Mandarin dictation. Right-click the microphone for system dictation. Clicking Done keeps your latest to-do edits.
+- Starting with 0.1.7, future updates can download in the background. Close the update window and check progress from the right-click menu, the tray or Settings → About. You choose when to restart.
+- We fixed menus closing unexpectedly on Mac, stutters at the game tables and trouble quitting or restarting with Moni open. You can resume entering a sign-in code after closing the window. TMI backs up unreadable memories, notes and growth counts. On Windows it shows where to get WebView2 if it’s missing.
+- If you enter a stake above 100,000 Tokens, the table shows the allowed range next to the field.
+- We revised the wording in all four languages. Error messages explain what happened, whether your work is safe and where to click next.
+
+## 日本語
+
+[TMI のサイト](https://www.tokenforest.com.au/tmi/en/) · [配布ファイル](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/tag/v0.1.7)
+
+**0.1.6 をお使いの方へ**　「設定 → 情報 → 更新を確認」で 0.1.7 が表示されたら、案内に沿ってダウンロードし、再起動してください。自分でつけた名前は残ります。性格のつまみと自由記入の設定は終了しました。覚えてほしいことはチャットで約束できます。
+
+### 初回の設定と新しい仲間
+
+- **ハジミが仲間入り。** Gemini App や Antigravity の作業記録をこの端末で検出すると、ハジミがやってきます。Gemini App の通常のチャットにはこの記録が残りません。話しかけるには「設定 → キャラ → 接続」で Antigravity CLI（`agy`）に別途ログインしてください。おうちにも住めます。WeChat の返信にはまだ対応していません。
+- クロードは Claudy に、コードX は Codexy に名前が変わりました。どの言語でも同じ書き方です。自分でつけた名前はそのままです。
+- 初回はこのパソコンに Claude と Codex があるか確認します。両方あれば、よく使うほうを選べます。どちらもなくても遊べます。青いおデブ魚と話すには DeepSeek キーを入力してください。最後のメールでのログインはスキップできます。
+
+### デスクトップと作業のお知らせ
+
+- TMI を開くと、彼女が画面の上から落ちてきます。まわりが白黒の漫画になり、着地したところから色が広がります。彼女は少し目を回して、頭をかいて、いつもの場所に座ります。はじめてのときは画面全体、次からは彼女のまわりだけで、離れるほど薄くなります。近くをクリックすると、すぐに色が戻ります。画面を撮影することも、許可を求めることもありません。
+- 手が空くと、新聞を読みます。Claudy はお茶を飲みながら読み、最後に新聞をたたんでクロスワードをします。Codexy はしっぽでコーヒーを持ち、しゃっくりをすると新聞の角が焦げます。青いおデブ魚はごはんを食べながら読み、安売りを見つけると目が輝きます。ポインタを近づけると、目を上げてこちらを見ます。ぼんやりしているときの点の目はなくなりました。
+- Codexy がキーボードを打つとき、しっぽが二股に見えなくなりました。画面の上にぶら下がって後ろに揺れるときも、しっぽが消えません。
+- 全画面でゲームモードになると、キャラと通知を隠し、使用量の記録は続けます。トレイから手動で切り替えることもできます。キャラをダブルクリックすると使用量が開き、外をクリックすると閉じます。クリックした先にも操作が届きます。
+- ツリー、ちょうちん、月餅は彼女について動きます。画面下端に沿ってドラッグするとその日はそこに残り、足元に戻すとまたついてきます。吹き出しも隣のキャラを避けて表示します。
+- Claude デスクトップ版も含め、会話ごとに進み具合と完了をお知らせします。完了の吹き出しを押すと、その会話に戻れます。判断を待つ間は手を振ります。今の手順や再試行もステータスに出ます。
+
+### 約束、記憶、AI の使用量
+
+- 「寝る時間だって言わないで」とチャットで頼めます。「決めたこと」は 12 件まで確認や削除ができます。性格のつまみと自由記入の設定は終了しました。お知らせ、しばらく静かにすること、着替え、画面を開くことなどを頼むと、返事の下に結果が出ます。取り消せる操作はそこから戻せます。
+- 「成長」は「記憶」「取り組み」「毎日」の 3 ページになりました。Claudy や Codexy に調べものや絵を頼むと、できたときに教えてくれます。「職業」、毎日の練習、考え続けていた問いを「取り組み」にまとめました。覚えた方法は残り、昔の手記は彼女のフォルダにテキストで残ります。設定に重複していた記憶のリングは外しました。
+- 記憶をオンにすると、会話の後に振り返り、週に一度はあなたの習慣にも目を向けます。連絡の頻度は 3 段階で、3 回続けて返信がないと一休みします。デスクトップのせりふ作りには AI の利用枠を使います。「接続」で「毎日新しいひとこと」をオフにできます。
+- モデルの自動確認は初期設定でオフです。オンにすると 24 時間に最大 1 回、端末でログイン済みの Claude Code と Codex にテスト文を 1 通ずつ送ります。利用枠を使い、選んだモデルを優先します。DeepSeek はキーを保存した場合のみ一覧を取得します。サービスごとに手動で確認することもできます。
+- **使用量の内訳を確認。**「設定 → TMI の使用量」でアプリ内チャット、WeChat の返信、モデルの自動確認を分けて集計します。以前「WeChat の返信」にまとめていた記録のうち、区別できない分は「チャット（旧版）」に表示します。WeChat の接続を切ると再送待ちの返信も取り消します。
+
+**Google に送る内容**　ハジミに送ったメッセージや画像は Google に送られます。会話の振り返りや記憶の整理、彼女からの連絡、おうちのせりふ作りでも、関係する会話やメモ、約束が送られ、Gemini の利用枠を使うことがあります。デスクトップ用の「毎日新しいひとこと」は「接続」でハジミのメニューからオフにできます。
+
+### おうち、着替え、ゲーム
+
+- ワンルームの窓からは魚市場と桟橋、小さなアパートからは坂を下る並木道、広い 1LDK からは三方に湖が見えます。ワンルームに窓とデスクライトも増えました。読み込み中も画面がウィンドウに合わせて変わります。街角、並木、湖畔、台所用品の位置も調整しました。
+- 4 人とも 3D モデルが新しくなりました。ワンルームには 1 人、小さなアパートには 2 人、広い 1LDK には 3 人まで住めます。右上の ⇄ で入れ替え、平日、週末、夜の服を試着できます。4 人とも一緒に動画を観られます。
+- ゲームは「おうち」か「使い方」から。無料のワンルームでログインせずに闘地主と四川麻雀ができます。ログイン中でも点数だけで遊べます。どちらの卓も部屋に合わせて変わります。盤上ゲームは広い 1LDK のテーブルから。ダーツの飛び方は力加減で変わり、終盤には狙う場所が出ます。
+
+### 友だち、訪問、ランキング
+
+- 招待カードに、相手がすることを 3 つの手順で書きました。画像をキャラに送る、キャラにドラッグする、「友だちを追加」で貼り付ける、どれでも使えます。スクリーンショットや切り取った画像でも大丈夫です。ログイン前なら預かっておき、ログイン後に申請します。申請や承認があると右上でお知らせします。
+- 友だちの家に行く前に、話してもよさそうなことを 3 つ書き、あなたが選んだものだけを話します。手紙で親善試合を約束したり、交代で 1 枚の絵を仕上げたりもできます。
+- 「アカウント・順位」で 4 人の残高を確認し、ハジミにもおこづかいを渡せます。アカウントと友だち帳ではハジミのアイコン 8 種類から選べ、ランキングのキャラにもできます。ランキングは左、プライバシーは右に移りました。GitHub の README にバッジを貼り直すと、新しいバージョン付きリンクで TMI が表示されます。
+
+### 使い方とメニュー
+
+- 右クリックメニューを並べ直しました。いちばん上がアカウントで、そこからログインできます。未読や友だち申請は項目の横に出て、まだ開いていない項目には何ができるか書いてあります。トレイのメニューも同じです。
+- 「使い方」を追加しました。右クリックメニュー、トレイ、おうちの「?」から開けます。最初にやる 4 つのことにボタンがあり、終わると印がつきます。
+
+### モニ、更新、不具合の修正
+
+- Windows で範囲を囲んでもモニが開かない問題と、ターミナルで文字を選ぶと処理が止まる問題を修正しました。Mac で TMI を中国語にすると、モニは標準で端末内の普通話音声入力を使います。マイクを右クリックするとシステムの音声入力に切り替えられます。「完了」を押すと編集中の ToDo も保存されます。
+- 0.1.7 からは次の更新をバックグラウンドでダウンロードできます。更新画面を閉じても、キャラの右クリックメニュー、トレイ、「設定 → 情報」で進み具合を確認できます。再起動のタイミングは自分で選べます。
+- Mac でメニューが勝手に閉じる問題、対局中のもたつき、モニを開くと終了や再起動ができない問題を修正しました。確認コードは画面を閉じても続きから入力できます。記憶、メモ、成長の記録が読み取れない場合はバックアップを残します。Windows で WebView2 がない場合は入手先が表示されます。
+- 基本点に 100,000 Tokens を超える数を入れると、入力欄の横に設定できる範囲が出ます。
+- 画面の文章を 4 言語すべてで書き直しました。うまくいかなかったときは、何が起きたか、データが残っているか、次にどこを押せばいいかを順に伝えます。
+
+## 한국어
+
+[제품 소개](README.ko.md) · [설치 파일](https://github.com/Ericcccccc777/TMI-Token-Made-Intelligence/releases/tag/v0.1.7)
+
+**0.1.6을 쓰고 있다면** 설정 → 정보에서 업데이트를 확인하세요. 0.1.7이 표시되면 안내에 따라 내려받고 다시 시작하세요. 직접 지어 준 이름은 유지돼요. 성격 조절과 직접 쓰는 캐릭터 설정은 사라졌어요. 기억해 줬으면 하는 건 채팅에서 약속으로 남겨 보세요.
+
+### 첫 설정과 새 친구
+
+- **하지미가 찾아와요.** TMI가 이 컴퓨터에서 Gemini App이나 Antigravity의 작업 기록을 감지하면 하지미가 나타나요. Gemini App의 일반 채팅에는 이런 기록이 남지 않아요. 대화하려면 설정 → 캐릭터 → 연결에서 Antigravity CLI(`agy`)에 따로 로그인하세요. 집에서 함께 살 수 있고 위챗 답장은 아직 지원하지 않아요.
+- 클로드는 Claudy로, 코드X는 Codexy로 이름이 바뀌었어요. 모든 언어에서 똑같이 써요. 직접 지어 준 이름은 그대로예요.
+- 처음 열면 이 컴퓨터에 Claude와 Codex가 있는지 확인해요. 둘 다 있으면 자주 쓰는 쪽을 물어봐요. 둘 다 없어도 놀 수 있고 DeepSeek 키를 넣으면 파란 뚱보 물고기와 채팅할 수 있어요. 마지막 이메일 로그인은 건너뛰어도 돼요.
+
+### 바탕화면과 작업 알림
+
+- TMI를 열면 그녀가 화면 위에서 떨어져요. 주변이 흑백 만화가 됐다가, 내려앉은 자리부터 색이 퍼져요. 잠깐 어질어질해하다가 머리를 긁적이고 제자리에 앉아요. 처음에는 화면 전체, 그다음부터는 그녀 주변만 바뀌고 멀어질수록 옅어져요. 가까이를 클릭하면 색이 바로 돌아와요. 화면을 캡처하지 않고 권한도 묻지 않아요.
+- 할 일이 없으면 신문을 읽어요. Claudy는 차를 마시며 읽다가 마지막에 신문을 접어 십자말풀이를 해요. Codexy는 꼬리로 커피를 들고, 딸꾹질을 하면 신문 모서리가 타요. 파란 뚱보 물고기는 밥을 먹으며 읽고, 싼 물건을 보면 눈이 반짝여요. 포인터를 가까이 대면 눈을 들어 바라봐요. 멍하니 있을 때의 점눈은 없앴어요.
+- Codexy가 키보드를 칠 때 꼬리가 두 갈래로 보이지 않아요. 화면 위에 매달려 뒤로 흔들릴 때도 꼬리가 사라지지 않아요.
+- 전체 화면에서 게임 모드로 바뀌면 캐릭터와 알림이 숨고 사용량은 계속 기록돼요. 트레이에서 직접 바꿀 수도 있어요. 캐릭터를 두 번 눌러 사용량을 확인하고 바깥을 누르면 닫혀요. 누른 곳에도 클릭이 전달돼요.
+- 크리스마스트리와 등롱, 월병은 캐릭터를 따라다녀요. 화면 아래쪽을 따라 끌어 놓으면 그날은 거기에 머물고 발치로 옮기면 다시 따라와요. 말풍선도 옆에 앉은 친구를 가리지 않게 나와요.
+- Claude 데스크톱 앱에서도 대화별로 진행 상황과 완료를 알려 줘요. 완료 말풍선을 누르면 해당 대화로 돌아가요. 결정을 기다릴 때는 손을 흔들어요. 몇 단계인지, 다시 시도 중인지도 표시돼요.
+
+### 약속, 기억, AI 사용량
+
+- 채팅에서 “이제 자라고 재촉하지 마”라고 부탁하세요. ‘약속한 것’에는 최대 12개까지 담고 확인하거나 지울 수 있어요. 성격 조절과 직접 쓰는 캐릭터 설정은 사라졌어요. 알림이나 조용히 있기, 옷 갈아입기, 창 열기 등을 부탁하면 답장 아래에 결과가 나와요. 되돌릴 수 있는 작업은 거기서 취소하세요.
+- ‘성장’은 ‘기억’, ‘하는 일’, ‘하루하루’ 세 페이지로 나뉘어요. Claudy나 Codexy에게 조사나 그림을 부탁하면 마쳤을 때 알려 줘요. 직업과 매일 연습, 계속 생각하던 질문을 ‘하는 일’에 모았어요. 배운 방법은 유지하고 이전 기록은 캐릭터 폴더에 글로 남겨요. 설정에 중복되던 기억 고리는 뺐어요.
+- 기억을 켜면 대화를 마칠 때 돌아보고 일주일에 한 번 습관도 살펴봐요. 먼저 연락하는 빈도는 세 단계예요. 세 번 연속 답이 없으면 잠시 쉬어요. 바탕화면에서 할 말을 만들 때 연결한 AI 한도를 써요. ‘연결’에서 ‘매일 새로운 말’을 끌 수 있어요.
+- 자동 모델 확인은 기본으로 꺼져 있어요. 켜면 24시간에 최대 한 번, 이 기기에서 로그인한 Claude Code와 Codex에 구독 한도를 써서 테스트 문장을 하나씩 보내요. 선택한 모델을 우선 확인하고 DeepSeek는 키를 저장했을 때만 목록을 가져와요. 서비스별로 직접 확인할 수도 있어요.
+- **사용량을 따로 볼 수 있어요.** 설정 → TMI 사용량에 앱 채팅과 위챗 답장, 자동 모델 확인이 따로 표시돼요. 예전에 ‘위챗 답장’으로 묶였던 기록 중 출처를 확인할 수 없는 건 ‘채팅 (이전 버전)’으로 표시해요. 위챗 연결을 끊으면 대기 중인 위챗 답장 재시도도 취소해요.
+
+**Google로 전송되는 내용**　하지미에게 보낸 메시지와 사진은 Google로 전송돼요. 대화를 돌아보거나 기억을 정리할 때, 먼저 말을 걸거나 집에서 할 말을 준비할 때도 관련 대화나 메모, 약속이 전송되고 내 Gemini 한도를 쓸 수 있어요. 바탕화면에서 할 말을 매일 만들지 않으려면 ‘연결’의 하지미 메뉴에서 ‘매일 새로운 말’을 끄세요.
+
+### 집과 옷, 게임
+
+- 원룸에서는 어시장과 부두가 보이고, 작은 아파트는 내리막 가로수길을 향하고, 넓은 투룸은 세 면에서 호수가 보여요. 원룸에는 창문과 스탠드가 생겼어요. 로딩 중에도 화면이 창 크기에 맞춰 바뀌어요. 길모퉁이와 가로수, 호숫가, 주방용품 위치도 다듬었어요.
+- 네 친구 모두 새 3D 모델이 생겼어요. 원룸에는 한 명, 작은 아파트에는 두 명, 넓은 투룸에는 세 명까지 살아요. 오른쪽 위 ⇄로 바꾸고 평일, 주말, 밤에 입을 옷을 미리 입어 보세요. 네 친구 모두 함께 영상을 볼 수 있어요.
+- 게임은 ‘그녀의 집’이나 ‘사용 안내’에서 시작하세요. 무료 원룸에서 로그인 없이 더우디주와 쓰촨 마작을 즐기고, 로그인한 뒤에도 잔액 변동 없이 점수만 기록할 수 있어요. 두 게임 모두 집마다 탁자 모양이 달라요. 보드게임은 넓은 투룸의 탁자에서 시작하세요. 다트는 던지는 힘에 따라 날아가고 끝날 무렵에는 조준할 곳을 알려 줘요.
+
+### 친구와 방문, 리더보드
+
+- 초대 카드에 상대가 할 일을 세 단계로 적었어요. 그림을 캐릭터에게 보내거나, 캐릭터 위로 끌어다 놓거나, ‘친구 추가’에서 붙여 넣으면 돼요. 스크린샷이나 잘린 그림도 알아봐요. 아직 로그인하지 않았다면 맡아 두었다가 로그인 후에 신청해요. 신청이나 수락이 있으면 오른쪽 위에 알려 드려요.
+- 친구 집에 가기 전에 나눌 이야기를 세 가지 적고 내가 고른 것만 말해요. 편지로 친선 경기를 약속하거나 한 그림을 번갈아 그려 완성할 수도 있어요.
+- ‘계정과 순위’에서 네 친구의 잔액을 보고 하지미에게도 용돈을 줄 수 있어요. 계정과 친구 목록에서 하지미 사진 8종을 고르거나 리더보드 캐릭터로 선택하세요. 리더보드는 왼쪽, 개인정보 안내는 오른쪽에 있어요. GitHub README에 배지를 다시 붙여 넣으면 버전이 붙은 새 이미지 링크로 TMI가 표시돼요.
+
+### 사용 안내와 메뉴
+
+- 우클릭 메뉴를 새로 정리했어요. 맨 위가 내 계정이고 거기서 바로 로그인할 수 있어요. 안 읽은 메시지와 친구 신청이 항목 옆에 보이고, 아직 열어 보지 않은 항목에는 무엇을 하는 곳인지 적혀 있어요. 트레이 메뉴도 같아요.
+- ‘사용 안내’가 생겼어요. 우클릭 메뉴, 트레이, 집의 물음표에서 열 수 있어요. 먼저 해 볼 네 가지에 버튼이 있고, 하고 나면 체크돼요.
+
+### 모니와 업데이트, 오류 수정
+
+- Windows에서 영역을 그린 뒤 모니가 열리지 않거나 터미널에서 글을 선택하면 명령이 멈추던 문제를 고쳤어요. Mac에서 TMI의 언어가 중국어라면 모니는 기본으로 기기에서 표준 중국어를 인식해요. 마이크를 우클릭하면 시스템 받아쓰기로 바꿀 수 있어요. ‘완료’를 누르면 방금 고친 할 일도 저장돼요.
+- 0.1.7부터는 다음 업데이트를 백그라운드에서 받을 수 있어요. 진행 창을 닫아도 캐릭터 우클릭 메뉴나 트레이, 설정 → 정보에서 진행 상황을 다시 확인하고 편할 때 다시 시작할 수 있어요.
+- Mac에서 메뉴가 저절로 닫히거나 패를 낼 때 끊기는 문제, 모니가 열려 있으면 종료나 다시 시작이 되지 않던 문제를 고쳤어요. 인증 코드는 창을 닫았다가 이어서 입력할 수 있어요. 기억과 메모, 성장 기록을 읽지 못하면 백업을 남겨요. Windows에 WebView2가 없으면 설치할 곳을 알려 줘요.
+- 기본 금액으로 100,000 Tokens를 넘는 값을 입력하면 입력란 옆에 가능한 범위가 표시돼요.
+- 네 언어 모두 화면 문구를 다듬었어요. 문제가 생기면 무슨 일이 있었는지, 작업 내용이 남아 있는지, 다음에 어디를 누르면 되는지 알려 줘요.
+
+## 安装与校验 · Installation · インストールと検証 · 설치와 확인
+
+**安装**　macOS 12 及以上用 `TokenForest-macos.dmg`，支持 Apple 芯片和 Intel。Windows x64 请完整解压 `TokenForest-windows.zip`，让 `TMI.exe` 和 `_internal` 文件夹放在一起。公开测试版在 Mac 上使用 ad-hoc 签名，未经 Apple 公证，Windows 包没有 Authenticode 签名。系统可能提示发布者未经验证。App 内更新会校验清单签名和安装包哈希。 手动安装请在本版 Release 的附件中找到 `SHA256SUMS`，逐位核对相应安装包的 SHA-256。两个安装包沿用 TokenForest 文件名，打开的是 TMI。0.1.0 用户请手动安装一次。
+
+**Installation**　For macOS 12 or later on Apple silicon or Intel, use `TokenForest-macos.dmg`. On Windows x64, extract all of `TokenForest-windows.zip` and keep `TMI.exe` beside the `_internal` folder. This public beta uses an ad-hoc macOS signature without Apple notarization and ships without Windows Authenticode signing. Your OS may show a publisher warning. The in-app updater verifies the manifest signature and package hashes. For a manual install, match the SHA-256 of your download to its entry in `SHA256SUMS` under Assets on the release page. Both packages keep the TokenForest filename and open as TMI. If you’re on 0.1.0, install manually once.
+
+**インストール**　macOS 12 以降の Apple シリコンと Intel では `TokenForest-macos.dmg` を使います。Windows x64 では `TokenForest-windows.zip` をすべて展開し、`TMI.exe` と `_internal` フォルダを同じ場所に置いてください。公開ベータ版は Mac では ad-hoc 署名で Apple の公証はなく、Windows では Authenticode 署名がありません。発行元の警告が出ることがあります。アプリ内更新ではマニフェストの署名とパッケージのハッシュを検証します。 手動でインストールする場合は、配布ページにある `SHA256SUMS` の該当行とダウンロードしたファイルの SHA-256 を照合してください。ファイル名には旧称の TokenForest が残っています。起動するアプリは TMI です。0.1.0 からは一度手動でインストールしてください。
+
+**설치**　macOS 12 이상에서는 Apple Silicon과 Intel 모두 `TokenForest-macos.dmg`를 쓰세요. Windows x64에서는 `TokenForest-windows.zip`을 모두 풀고 `TMI.exe`와 `_internal` 폴더를 같은 곳에 두세요. 공개 베타는 Mac에서 ad-hoc 서명을 사용하며 Apple 공증을 받지 않았어요. Windows용에는 Authenticode 서명이 없어요. 운영 체제에서 게시자 경고가 표시될 수 있어요. 앱에서 업데이트할 때는 매니페스트 서명과 패키지 해시를 검증해요. 직접 설치할 때는 릴리스 페이지의 `SHA256SUMS`에서 같은 파일 이름을 찾아 내려받은 파일의 SHA-256과 비교하세요. 파일 이름은 TokenForest로 유지하며 실행하면 TMI가 열려요. 0.1.0에서는 한 번 직접 설치해 주세요.
+
+---
+
 # TMI v0.1.6 · 公开测试版 · Public beta
 
 ## 中文

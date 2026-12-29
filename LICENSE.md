@@ -21,6 +21,8 @@ This repository contains no source code. It is the public home of TMI: documenta
 
 No open-source license is granted by this repository.
 
+Third-party licences still apply. See [EULA §§5.3 and 6.3](https://www.tokenforest.com.au/tmi/en/terms/) for bundled components and BlueGiantFish artwork. Section 6.3 identifies the artists, the adaptation and its [CC BY-NC-SA 4.0 licence](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
 The characters are fan creations. Claude, Codex, DeepSeek, Kimi, GLM, Gemini and the other names are trademarks of their respective owners; TMI is not affiliated with or endorsed by them.
 
 For permissions beyond the above (press, partnerships and so on), contact [contact@tokenforest.com.au](mailto:contact@tokenforest.com.au).
@@ -44,6 +46,8 @@ For permissions beyond the above (press, partnerships and so on), contact [conta
 
 这个仓库不授予任何开源许可。
 
+第三方许可仍然适用。随附组件和蓝色大肥鱼图稿的许可见[英文许可协议第 5.3、6.3 节](https://www.tokenforest.com.au/tmi/en/terms/)。第 6.3 节列出了原作者、改编说明和适用的 [CC BY-NC-SA 4.0 许可](https://creativecommons.org/licenses/by-nc-sa/4.0/)。
+
 角色都是粉丝向创作。Claude、Codex、DeepSeek、Kimi、GLM、Gemini 等名字是各自公司的商标，TMI 和它们没有关联，也没有得到它们的认可。
 
 需要以上范围之外的授权（媒体、合作等），请联系 [contact@tokenforest.com.au](mailto:contact@tokenforest.com.au)。
@@ -66,6 +70,8 @@ For permissions beyond the above (press, partnerships and so on), contact [conta
 - TMI의 자료를 자기 것으로 내세우거나 다른 소프트웨어, 게임, 에셋 팩에 쓰기.
 
 이 저장소는 어떤 오픈 소스 라이선스도 부여하지 않습니다.
+
+제삼자 라이선스는 그대로 적용됩니다. 포함된 구성 요소와 파란 뚱보 물고기 그림은 [영문 최종 사용자 라이선스 계약 5.3절과 6.3절](https://www.tokenforest.com.au/tmi/en/terms/)을 참조하세요. 6.3절에는 원작자와 각색 내용, 적용되는 [CC BY-NC-SA 4.0 라이선스](https://creativecommons.org/licenses/by-nc-sa/4.0/)가 명시되어 있습니다.
 
 캐릭터들은 팬 창작물입니다. Claude, Codex, DeepSeek, Kimi, GLM, Gemini 등의 이름은 각 소유자의 상표이며, TMI는 이들과 제휴하거나 승인받은 관계가 아닙니다.
 
